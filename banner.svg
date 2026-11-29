@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-labelledby="title description">
+<title id="title">Vladislav — Web and interface development</title>
+<desc id="description">Minimal editorial banner with an interface layout illustration.</desc>
+<rect width="1280" height="340" rx="20" fill="#14191e"/>
+<rect x="1" y="1" width="1278" height="338" rx="19" fill="none" stroke="#39434b"/>
+<path d="M56 66H1224M56 278H1224" stroke="#39434b"/>
+<circle cx="64" cy="36" r="4" fill="#b9cfb8"/>
+<text x="79" y="41" fill="#b9cfb8" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="3">DEVELOPER PORTFOLIO</text>
+<text x="1224" y="41" text-anchor="end" fill="#9da9b0" font-family="monospace" font-size="13">KLAVINWS-STAR</text>
+<text x="56" y="155" fill="#f3f2ed" font-family="Arial, Helvetica, sans-serif" font-size="70" font-weight="700" letter-spacing="-2">Vladislav.</text>
+<text x="59" y="204" fill="#b9cfb8" font-family="Arial, Helvetica, sans-serif" font-size="26" letter-spacing="1">Web &amp; interface development</text>
+<text x="59" y="243" fill="#a5b0b7" font-family="Arial, Helvetica, sans-serif" font-size="18">Design, frontend, thoughtful digital tools.</text>
+<g transform="translate(875 90)">
+ <rect width="328" height="164" rx="10" fill="#1e272d" stroke="#53616a"/>
+ <path d="M0 29H328" stroke="#53616a"/>
+ <circle cx="15" cy="15" r="3" fill="#b9cfb8"/><circle cx="26" cy="15" r="3" fill="#687980"/><circle cx="37" cy="15" r="3" fill="#687980"/>
+ <rect x="16" y="45" width="122" height="8" rx="3" fill="#b9cfb8"/>
+ <rect x="16" y="62" width="92" height="5" rx="2" fill="#697880"/>
+ <rect x="16" y="73" width="106" height="5" rx="2" fill="#697880"/>
+ <rect x="16" y="91" width="56" height="16" rx="4" fill="#b9cfb8"/>
+ <rect x="155" y="44" width="156" height="63" rx="5" fill="#2c3b39" stroke="#536a5d"/>
+ <path d="M166 94l34-31 31 16 26-21 43 36" fill="none" stroke="#b9cfb8" stroke-width="2"/>
+ <rect x="16" y="119" width="93" height="29" rx="4" fill="#2d363e"/>
+ <rect x="117" y="119" width="93" height="29" rx="4" fill="#2d363e"/>
+ <rect x="218" y="119" width="93" height="29" rx="4" fill="#2d363e"/>
+</g>
+<text x="57" y="313" fill="#9da9b0" font-family="monospace" font-size="14">01 / DESIGN</text>
+<text x="268" y="313" fill="#9da9b0" font-family="monospace" font-size="14">02 / DEVELOPMENT</text>
+<text x="550" y="313" fill="#9da9b0" font-family="monospace" font-size="14">03 / QUALITY</text>
+<text x="1224" y="313" text-anchor="end" fill="#b9cfb8" font-family="monospace" font-size="14">HTML · CSS · JS</text>
+</svg>
