@@ -2,7 +2,7 @@
 
 <img src="banner.svg" width="100%" alt="Владислав Пантелеев — веб-разработка и дизайн интерфейсов">
 
-[**Портфолио**](https://panteleev.netlify.app/) &nbsp;·&nbsp; [**Telegram**](https://t.me/youroutsider) &nbsp;·&nbsp; [**Проекты**](#проекты)
+[**Портфолио**](https://panteleev.netlify.app/) &nbsp;·&nbsp; [**Telegram**](https://t.me/youroutsider) &nbsp;·&nbsp; [**Проекты**](#избранные-проекты)
 
 </div>
 
@@ -12,7 +12,7 @@
 
 Открыт к предложениям по работе в сфере frontend-разработки и создания цифровых продуктов.
 
-## Проекты
+## Избранные проекты
 
 ### 01 / Вересник
 
@@ -22,7 +22,7 @@
 
 **Технологии:** HTML, CSS, JavaScript, Node.js. Адаптивная вёрстка, работа с API, браузерные проверки.
 
-[Открыть сайт](https://veresnik.netlify.app/) · [Репозиторий](https://github.com/klavinws-star/veresnik) · [Архитектура](https://github.com/klavinws-star/veresnik/blob/main/docs/ARCHITECTURE.md)
+[Открыть сайт](https://veresnik.netlify.app/) · [Репозиторий](https://github.com/klavinws-star/veresnik) · [Архитектура](https://github.com/klavinws-star/veresnik/blob/main/docs/ARCHITECTURE.md) · [Тесты](https://github.com/klavinws-star/veresnik/blob/main/docs/TESTING.md)
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/klavinws-star/veresnik/main/docs/screenshots/mobile-home.jpg" width="28%" alt="Мобильная главная">
@@ -32,9 +32,11 @@
 
 ### 02 / PANTELEEV.
 
+[![Личный сайт-портфолио](assets/portfolio-desktop.jpg)](https://panteleev.netlify.app/)
+
 Личный сайт-портфолио: презентация работ, опыта и навыков, адаптивная композиция и собственная визуальная система.
 
-[Открыть портфолио](https://panteleev.netlify.app/)
+[Открыть портфолио](https://panteleev.netlify.app/) · [Мобильная версия](assets/portfolio-mobile.jpg)
 
 ## Технологии и инструменты
 
@@ -48,6 +50,5 @@
 
 ## Связаться со мной
 
-**Telegram:** [@youroutsider](https://t.me/youroutsider)  
+**Telegram:** [@youroutsider](https://t.me/youroutsider)
 **Портфолио:** [panteleev.netlify.app](https://panteleev.netlify.app/)
-
