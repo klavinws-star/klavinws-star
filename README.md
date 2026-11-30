@@ -2,7 +2,11 @@
 
 <img src="assets/workspace-cat.svg" width="100%" alt="Владислав Пантелеев — веб-разработка и дизайн интерфейсов">
 
-[**Портфолио**](https://panteleev.netlify.app/) &nbsp;·&nbsp; [**Telegram**](https://t.me/youroutsider) &nbsp;·&nbsp; [**Проекты**](#избранные-проекты)
+<a href="https://panteleev.netlify.app/"><img src="assets/nav-portfolio.svg" width="29%" alt="Портфолио"></a>
+&nbsp;
+<a href="https://t.me/youroutsider"><img src="assets/nav-telegram.svg" width="29%" alt="Telegram"></a>
+&nbsp;
+<a href="#избранные-проекты"><img src="assets/nav-projects.svg" width="29%" alt="Проекты"></a>
 
 </div>
 
