@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="banner.svg"><img src="assets/banner.gif" width="100%" alt="Владислав Пантелеев — веб-разработка и дизайн интерфейсов"></picture>
+<img src="assets/profile-header-v3.gif" width="100%" alt="Владислав Пантелеев — веб-разработка и дизайн интерфейсов">
 
 [**Портфолио**](https://panteleev.netlify.app/) &nbsp;·&nbsp; [**Telegram**](https://t.me/youroutsider) &nbsp;·&nbsp; [**Проекты**](#избранные-проекты)
 
