@@ -12,19 +12,19 @@
 
 </div>
 
-## Обо мне
-
 <p align="center">
 <img src="assets/about-me.svg" width="100%" alt="Обо мне: веб-разработка, дизайн интерфейсов, автоматизация, пять этапов работы и технологии">
 </p>
 
 <details>
-<summary>Текстовая версия</summary>
+<summary>Текстовая версия и навыки</summary>
 
+Занимаюсь веб-разработкой, дизайном интерфейсов и автоматизацией. Создаю адаптивные сайты и прикладные приложения: от идеи и прототипа до тестирования и публикации.
 
-Занимаюсь веб-разработкой и дизайном интерфейсов. Создаю адаптивные сайты и прикладные приложения: продумываю структуру, визуальную часть, логику взаимодействия и проверяю результат.
-
-Открыт к предложениям по работе в сфере frontend-разработки и создания цифровых продуктов.
+- **Разработка:** HTML, CSS, JavaScript, Node.js, REST API.
+- **Дизайн:** Figma, прототипирование, UI/UX, Photoshop, Lightroom.
+- **Инструменты:** Git, GitHub, Chrome DevTools, Playwright, PowerShell.
+- **Desktop-проекты:** Go, Win32 и Windows Core Audio в AdShh.
 
 </details>
 
@@ -68,17 +68,6 @@
 [Открыть портфолио](https://panteleev.netlify.app/) · [Мобильная версия](assets/portfolio-mobile.jpg)
 
 <p align="center"><img src="assets/section-divider.svg" width="100%" alt=""></p>
-
-## Технологии и инструменты
-
-| Направление | Инструменты |
-| :--- | :--- |
-| Веб-разработка | HTML, CSS, JavaScript |
-| Дизайн интерфейсов | Figma, адаптивная вёрстка, прототипирование |
-| Desktop-разработка | Go, Win32, Core Audio, PowerShell |
-| Разработка и публикация | Git, GitHub, Node.js |
-| Проверка проектов | Chrome DevTools, Playwright |
-| Графика | Photoshop, Lightroom |
 
 ## Связаться со мной
 
