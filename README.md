@@ -2,11 +2,13 @@
 
 <img src="assets/workspace-cat.svg" width="100%" alt="Владислав Пантелеев — веб-разработка и дизайн интерфейсов">
 
-<a href="https://panteleev.netlify.app/"><img src="assets/nav-portfolio.svg" width="29%" alt="Портфолио"></a>
+<a href="https://panteleev.netlify.app/"><img src="assets/nav-portfolio.svg" width="23%" alt="Портфолио"></a>
 &nbsp;
-<a href="https://t.me/youroutsider"><img src="assets/nav-telegram.svg" width="29%" alt="Telegram"></a>
+<a href="https://t.me/youroutsider"><img src="assets/nav-telegram.svg" width="23%" alt="Telegram"></a>
 &nbsp;
-<a href="#избранные-проекты"><img src="assets/nav-projects.svg" width="29%" alt="Проекты"></a>
+<a href="#избранные-проекты"><img src="assets/nav-projects.svg" width="23%" alt="Проекты"></a>
+
+<p><img src="assets/availability-note.svg" width="310" alt="Открыт к предложениям о работе"></p>
 
 </div>
 
@@ -41,6 +43,8 @@
 Личный сайт-портфолио: презентация работ, опыта и навыков, адаптивная композиция и собственная визуальная система.
 
 [Открыть портфолио](https://panteleev.netlify.app/) · [Мобильная версия](assets/portfolio-mobile.jpg)
+
+<p align="center"><img src="assets/section-divider.svg" width="100%" alt=""></p>
 
 ## Технологии и инструменты
 
