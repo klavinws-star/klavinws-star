@@ -20,7 +20,20 @@
 
 ## Избранные проекты
 
-### 01 / Вересник
+### 01 / AdShh
+
+[![AdShh — More music. Less noise.](https://raw.githubusercontent.com/klavinws-star/AdShh/main/docs/media/adshh-animated.svg)](https://klavinws-star.github.io/AdShh/)
+
+Нативное приложение для Windows, которое автоматически заглушает рекламные паузы и возвращает звук с продолжением музыки. Компактный медиаплеер, обложки треков, анимированный маскот и локальная статистика.
+
+**Технологии:** Go, Win32, Windows Core Audio, COM, WinRT, PowerShell, JavaScript, SVG.
+
+**Инженерная часть:** управление аудиосессиями, восстановление звука, модульная архитектура, расширение Chromium, установщик и проверка подписанных обновлений. 208 Go-тестов и подтестов, 12 браузерных тестов и 10 проверок обновлений.
+
+[Интерактивная презентация](https://klavinws-star.github.io/AdShh/) · [Репозиторий](https://github.com/klavinws-star/AdShh) · [Скачать RC 1](https://github.com/klavinws-star/AdShh/releases/tag/v2.0.0-rc.1) · [Архитектура](https://github.com/klavinws-star/AdShh/blob/main/docs/architecture/overview.md)
+
+
+### 02 / Вересник
 
 [![Вересник — сайт мастерской](https://raw.githubusercontent.com/klavinws-star/veresnik/main/docs/screenshots/desktop-home.jpg)](https://veresnik.netlify.app/)
 
@@ -36,7 +49,7 @@
 <img src="https://raw.githubusercontent.com/klavinws-star/veresnik/main/docs/screenshots/mobile-product.jpg" width="28%" alt="Карточка изделия">
 </div>
 
-### 02 / PANTELEEV.
+### 03 / PANTELEEV.
 
 [![Личный сайт-портфолио](assets/portfolio-desktop.jpg)](https://panteleev.netlify.app/)
 
@@ -52,6 +65,7 @@
 | :--- | :--- |
 | Веб-разработка | HTML, CSS, JavaScript |
 | Дизайн интерфейсов | Figma, адаптивная вёрстка, прототипирование |
+| Desktop-разработка | Go, Win32, Core Audio, PowerShell |
 | Разработка и публикация | Git, GitHub, Node.js |
 | Проверка проектов | Chrome DevTools, Playwright |
 | Графика | Photoshop, Lightroom |
