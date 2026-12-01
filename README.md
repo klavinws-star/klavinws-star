@@ -74,14 +74,14 @@
 
 <p align="center"><sub>Личное портфолио · Адаптивный интерфейс · Интерактивные презентации</sub></p>
 
-<br>
+## Связаться со мной
 
-### Связаться со мной
-
-Открыт к предложениям о работе. Обсудим ваши задачи в Telegram.
+Открыт к предложениям по работе в области веб-разработки и дизайна интерфейсов.
 
 <p align="left">
-<a href="https://t.me/youroutsider"><img src="assets/contact-inline-telegram.svg" width="266" alt="Telegram — @youroutsider"></a>
-&nbsp;&nbsp;
-<a href="https://vladpanteleev.ru/"><img src="assets/contact-inline-portfolio.svg" width="286" alt="Портфолио — vladpanteleev.ru"></a>
+<a href="https://t.me/youroutsider"><img src="assets/contact-primary-telegram.svg" width="270" alt="Написать в Telegram — @youroutsider"></a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://vladpanteleev.ru/"><img src="assets/contact-secondary-portfolio.svg" width="250" alt="Открыть портфолио — vladpanteleev.ru"></a>
 </p>
+
+<sub>Предпочтительный способ связи — Telegram.</sub>
