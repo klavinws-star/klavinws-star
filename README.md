@@ -61,11 +61,11 @@
 
 ### 03 / PANTELEEV.
 
-[![Личный сайт-портфолио](assets/portfolio-desktop.jpg)](https://panteleev.netlify.app/)
+[![PANTELEEV. — личное пространство моих проектов](assets/panteleev-animated.svg)](https://panteleev.netlify.app/)
 
 Личный сайт-портфолио: презентация работ, опыта и навыков, адаптивная композиция и собственная визуальная система.
 
-[Открыть портфолио](https://panteleev.netlify.app/) · [Мобильная версия](assets/portfolio-mobile.jpg)
+[Открыть портфолио](https://panteleev.netlify.app/) · [Интерактивная карточка](https://klavinws-star.github.io/klavinws-star/panteleev/)
 
 <p align="center"><img src="assets/section-divider.svg" width="100%" alt=""></p>
 
