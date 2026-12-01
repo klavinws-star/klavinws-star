@@ -51,7 +51,7 @@
 
 ### 02 / Вересник
 
-[![Вересник — сайт мастерской](https://raw.githubusercontent.com/klavinws-star/veresnik/main/docs/screenshots/desktop-home.jpg)](https://veresnik.netlify.app/)
+[![Вересник — анимированная презентация мастерской](https://raw.githubusercontent.com/klavinws-star/veresnik/main/docs/showcase/cover.svg)](https://klavinws-star.github.io/klavinws-star/veresnik/)
 
 Сайт-витрина мастерской с интерактивным каталогом, фильтрами, карточками изделий, подборкой заказа и сравнением фотографий до и после обработки.
 
@@ -59,6 +59,8 @@
 
 <p align="center">
 <a href="https://veresnik.netlify.app/"><img src="assets/veresnik-action-site.svg" width="208" alt="Открыть сайт"></a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://klavinws-star.github.io/klavinws-star/veresnik/"><img src="assets/veresnik-action-demo.svg" width="208" alt="Презентация"></a>
 &nbsp;&nbsp;&nbsp;
 <a href="https://github.com/klavinws-star/veresnik"><img src="assets/veresnik-action-code.svg" width="208" alt="Исходный код"></a>
 </p>
