@@ -1,6 +1,9 @@
 <div align="center">
 
+<picture>
+<source media="(prefers-color-scheme: light)" srcset="assets/workspace-cat-day.svg">
 <img src="assets/workspace-cat.svg" width="100%" alt="Владислав Пантелеев — веб-разработка и дизайн интерфейсов">
+</picture>
 
 <a href="https://vladpanteleev.ru/"><img src="assets/nav-portfolio.svg" width="23%" alt="Портфолио"></a>
 &nbsp;
@@ -54,7 +57,13 @@
 
 **Технологии:** HTML, CSS, JavaScript, Node.js. Адаптивная вёрстка, работа с API, браузерные проверки.
 
-[Открыть сайт](https://veresnik.netlify.app/) · [Репозиторий](https://github.com/klavinws-star/veresnik) · [Архитектура](https://github.com/klavinws-star/veresnik/blob/main/docs/ARCHITECTURE.md) · [Тесты](https://github.com/klavinws-star/veresnik/blob/main/docs/TESTING.md)
+<p align="center">
+<a href="https://veresnik.netlify.app/"><img src="assets/veresnik-action-site.svg" width="208" alt="Открыть сайт"></a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/klavinws-star/veresnik"><img src="assets/veresnik-action-code.svg" width="208" alt="Исходный код"></a>
+</p>
+
+<p align="center"><sub><a href="https://github.com/klavinws-star/veresnik/blob/main/docs/ARCHITECTURE.md">Архитектура</a> &nbsp; · &nbsp; <a href="https://github.com/klavinws-star/veresnik/blob/main/docs/TESTING.md">Тестирование</a></sub></p>
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/klavinws-star/veresnik/main/docs/screenshots/mobile-home.jpg" width="28%" alt="Мобильная главная">
@@ -73,6 +82,31 @@
 </p>
 
 <p align="center"><sub>Личное портфолио · Адаптивный интерфейс · Интерактивные презентации</sub></p>
+
+## Журнал разработки
+
+<p align="center"><picture>
+<source media="(prefers-color-scheme: light)" srcset="assets/dev-journal-light.svg">
+<img src="assets/dev-journal-dark.svg" width="100%" alt="Последние обновления проектов. Ссылки на изменения ниже.">
+</picture></p>
+
+<details>
+<summary>Открыть историю обновлений и релизы</summary>
+
+<!-- DEV-JOURNAL:START -->
+
+| Дата (UTC) | Проект | Событие |
+|:--|:--|:--|
+| 2026-12-01 | PANTELEEV. | [Обновление кода · f839f0a](https://github.com/klavinws-star/klavinws-star/commit/f839f0a9934ac2be50ad8785d6e71a5231cf35cc) |
+| 2026-11-30 | AdShh | [Обновление кода · 502e64c](https://github.com/klavinws-star/AdShh/commit/502e64cf1c331d87b112e23f7cf99132a863a352) |
+| 2026-11-30 | AdShh | [Релиз · v2.0.0-rc.1](https://github.com/klavinws-star/AdShh/releases/tag/v2.0.0-rc.1) |
+| 2026-11-29 | Вересник | [Обновление кода · 937bbc3](https://github.com/klavinws-star/veresnik/commit/937bbc30bd003a750c6e03bb47d4abc4f10b5432) |
+
+<!-- DEV-JOURNAL:END -->
+
+</details>
+
+<sub>Данные из публичных репозиториев GitHub · последние зафиксированные обновления</sub>
 
 ## Связаться со мной
 
