@@ -11,13 +11,16 @@
 &nbsp;
 <a href="#избранные-проекты"><img src="assets/nav-projects.svg" width="23%" alt="Проекты"></a>
 
-<p><img src="assets/availability-note.svg" width="310" alt="Открыт к предложениям о работе"></p>
+
 
 </div>
 
-<p align="center">
-<img src="assets/about-me.svg" width="100%" alt="Обо мне: веб-разработка, дизайн интерфейсов, автоматизация, пять этапов работы и технологии">
-</p>
+## Обо мне
+
+<picture>
+<source media="(max-width: 600px)" srcset="assets/workspace-v7/about-mobile.svg">
+<img src="assets/workspace-v7/about.svg" width="100%" alt="Разработка, дизайн, автоматизация и инструменты">
+</picture>
 
 <details>
 <summary>Текстовая версия и навыки</summary>
@@ -33,39 +36,34 @@
 
 ## Избранные проекты
 
-### 01 / AdShh
-
-[![AdShh — More music. Less noise.](https://raw.githubusercontent.com/klavinws-star/AdShh/main/docs/media/adshh-animated.svg)](https://klavinws-star.github.io/AdShh/)
-
 <p align="center">
-<a href="https://klavinws-star.github.io/AdShh/"><img src="assets/adshh-action-demo.svg" width="208" alt="Демонстрация"></a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/klavinws-star/AdShh"><img src="assets/adshh-action-code.svg" width="208" alt="Исходный код"></a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/klavinws-star/AdShh/releases/tag/v2.0.0-rc.1"><img src="assets/adshh-action-download.svg" width="208" alt="Скачать RC 1"></a>
+<a href="https://klavinws-star.github.io/AdShh/">
+<picture>
+<source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/klavinws-star/AdShh/main/docs/media/adshh-animated.svg">
+<img src="assets/workspace-v7/adshh.svg" width="100%" alt="AdShh — More music. Less noise.">
+</picture>
+</a>
 </p>
 
-<p align="center"><sub>Go · Win32 · Windows Core Audio &nbsp; / &nbsp; <a href="https://github.com/klavinws-star/AdShh/blob/main/docs/architecture/overview.md">Архитектура</a> &nbsp; · &nbsp; <a href="https://github.com/klavinws-star/AdShh/blob/main/RC1-ACCEPTANCE.md">Тестирование</a></sub></p>
+**AdShh** — утилита Windows для приглушения рекламы. Go · Win32 · Core Audio.
 
-<br>
-
-### 02 / Вересник
-
-[![Вересник — анимированная презентация мастерской](https://raw.githubusercontent.com/klavinws-star/veresnik/main/docs/showcase/cover.svg)](https://klavinws-star.github.io/klavinws-star/veresnik/)
-
-Сайт-витрина мастерской с интерактивным каталогом, фильтрами, карточками изделий, подборкой заказа и сравнением фотографий до и после обработки.
-
-**Технологии:** HTML, CSS, JavaScript, Node.js. Адаптивная вёрстка, работа с API, браузерные проверки.
+[Демонстрация](https://klavinws-star.github.io/AdShh/) · [Код](https://github.com/klavinws-star/AdShh) · [Релизы](https://github.com/klavinws-star/AdShh/releases) · [Архитектура](https://github.com/klavinws-star/AdShh/blob/main/docs/architecture/overview.md) · [Тесты](https://github.com/klavinws-star/AdShh/blob/main/RC1-ACCEPTANCE.md)
 
 <p align="center">
-<a href="https://veresnik.netlify.app/"><img src="assets/veresnik-action-site.svg" width="208" alt="Открыть сайт"></a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://klavinws-star.github.io/klavinws-star/veresnik/"><img src="assets/veresnik-action-demo.svg" width="208" alt="Презентация"></a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/klavinws-star/veresnik"><img src="assets/veresnik-action-code.svg" width="208" alt="Исходный код"></a>
+<a href="https://klavinws-star.github.io/klavinws-star/veresnik/">
+<picture>
+<source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/klavinws-star/veresnik/main/docs/showcase/cover.svg">
+<img src="assets/workspace-v7/veresnik.svg" width="100%" alt="Вересник — сайт мастерской">
+</picture>
+</a>
 </p>
 
-<p align="center"><sub><a href="https://github.com/klavinws-star/veresnik/blob/main/docs/ARCHITECTURE.md">Архитектура</a> &nbsp; · &nbsp; <a href="https://github.com/klavinws-star/veresnik/blob/main/docs/TESTING.md">Тестирование</a></sub></p>
+**Вересник** — сайт мастерской с каталогом, фильтрами и подбором заказа.
+
+[Сайт](https://veresnik.netlify.app/) · [Презентация](https://klavinws-star.github.io/klavinws-star/veresnik/) · [Код](https://github.com/klavinws-star/veresnik) · [Архитектура](https://github.com/klavinws-star/veresnik/blob/main/docs/ARCHITECTURE.md) · [Тесты](https://github.com/klavinws-star/veresnik/blob/main/docs/TESTING.md)
+
+<details>
+<summary>Мобильные экраны</summary>
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/klavinws-star/veresnik/main/docs/screenshots/mobile-home.jpg" width="28%" alt="Мобильная главная">
@@ -73,42 +71,45 @@
 <img src="https://raw.githubusercontent.com/klavinws-star/veresnik/main/docs/screenshots/mobile-product.jpg" width="28%" alt="Карточка изделия">
 </div>
 
-### 03 / PANTELEEV.
-
-[![PANTELEEV. — личное пространство моих проектов](assets/panteleev-animated.svg)](https://vladpanteleev.ru/)
+</details>
 
 <p align="center">
-<a href="https://vladpanteleev.ru/"><img src="assets/portfolio-action-site.svg" width="208" alt="Открыть сайт"></a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://klavinws-star.github.io/klavinws-star/panteleev/"><img src="assets/portfolio-action-demo.svg" width="208" alt="Презентация"></a>
+<a href="https://vladpanteleev.ru/">
+<picture>
+<source media="(max-width: 600px)" srcset="assets/panteleev-animated.svg">
+<img src="assets/workspace-v7/panteleev.svg" width="100%" alt="PANTELEEV. — личное портфолио">
+</picture>
+</a>
 </p>
 
-<p align="center"><sub>Личное портфолио · Адаптивный интерфейс · Интерактивные презентации</sub></p>
+**PANTELEEV.** — личное портфолио и интерактивные презентации проектов.
+
+[Сайт](https://vladpanteleev.ru/) · [Презентация](https://klavinws-star.github.io/klavinws-star/panteleev/)
 
 ## Журнал разработки
 
-<p align="center"><picture>
-<source media="(prefers-color-scheme: light)" srcset="assets/dev-journal-light.svg">
-<img src="assets/dev-journal-dark.svg" width="100%" alt="Последние обновления проектов. Ссылки на изменения ниже.">
-</picture></p>
+<picture>
+<source media="(max-width: 600px)" srcset="assets/workspace-v7/journal-mobile.svg">
+<img src="assets/workspace-v7/journal.svg" width="100%" alt="Последние изменения публичных проектов">
+</picture>
 
 <details>
-<summary>Открыть историю обновлений и релизы</summary>
+<summary>История изменений и ссылки на коммиты</summary>
 
 <!-- DEV-JOURNAL:START -->
 
 | Дата (UTC) | Проект | Событие |
 |:--|:--|:--|
+| 2026-12-01 | Вересник | [Обновление кода · 030903b](https://github.com/klavinws-star/veresnik/commit/030903ba2f3b5446c729c06d60eb2a008c75e0a5) |
+| 2026-12-01 | AdShh | [Обновление кода · 157e6dd](https://github.com/klavinws-star/AdShh/commit/157e6dd3f328074e2d326af7ca7053852336e155) |
 | 2026-12-01 | PANTELEEV. | [Обновление кода · f839f0a](https://github.com/klavinws-star/klavinws-star/commit/f839f0a9934ac2be50ad8785d6e71a5231cf35cc) |
-| 2026-11-30 | AdShh | [Обновление кода · 502e64c](https://github.com/klavinws-star/AdShh/commit/502e64cf1c331d87b112e23f7cf99132a863a352) |
 | 2026-11-30 | AdShh | [Релиз · v2.0.0-rc.1](https://github.com/klavinws-star/AdShh/releases/tag/v2.0.0-rc.1) |
-| 2026-11-29 | Вересник | [Обновление кода · 937bbc3](https://github.com/klavinws-star/veresnik/commit/937bbc30bd003a750c6e03bb47d4abc4f10b5432) |
 
 <!-- DEV-JOURNAL:END -->
 
 </details>
 
-<sub>Данные из публичных репозиториев GitHub · последние зафиксированные обновления</sub>
+<sub>Данные из публичных репозиториев GitHub · последние зафиксированные обновления.</sub>
 
 ## Связаться со мной
 
