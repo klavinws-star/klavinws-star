@@ -11,7 +11,7 @@ const rows=[];
 for(const [repo,name,filter] of [['AdShh','AdShh',''],['veresnik','Вересник',''],['klavinws-star','PANTELEEV.','&path=docs%2Fpanteleev']]){
   const [c]=await get(repo+'/commits?per_page=1'+filter);
   if(!c||!/^[a-f0-9]{40}$/.test(c.sha))throw Error('Missing commit '+repo);
-  rows.push({name,kind:'Обновление кода',date:c.commit.committer.date.slice(0,10),detail:c.sha.slice(0,7),url:'https://github.com/'+owner+'/'+repo+'/commit/'+c.sha});
+  rows.push({name,kind:repo==='klavinws-star'?'Презентация':'Обновление',date:c.commit.committer.date.slice(0,10),detail:c.sha.slice(0,7),url:'https://github.com/'+owner+'/'+repo+'/commit/'+c.sha});
 }
 const [r]=await get('AdShh/releases?per_page=1');
 if(r?.published_at&&/^[A-Za-z0-9._-]{1,36}$/.test(r.tag_name))rows.push({name:'AdShh',kind:'Релиз',date:r.published_at.slice(0,10),detail:r.tag_name,url:'https://github.com/'+owner+'/AdShh/releases/tag/'+r.tag_name});
@@ -19,7 +19,7 @@ rows.sort((a,b)=>b.date.localeCompare(a.date)||a.name.localeCompare(b.name)||a.k
 for(const r of rows)if(!/^\d{4}-\d{2}-\d{2}$/.test(r.date))throw Error('Invalid date');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[c]));
 function svg(light){
-  const [bg,card,line,fg,muted,accent]=light?['#f3e8df','#fcf5ee','#d8c3b9','#38282d','#765a60','#864854']:['#251d25','#2e252d','#59444e','#f3e4d7','#c0a3a6','#e3b3a5'];
+  const [bg,card,line,fg,muted,accent]=light?['#f3e8df','#fcf5ee','#d8c3b9','#38282d','#765a60','#864854']:['#15181e','#1c2026','#453b38','#f4efeb','#bdc3c4','#d5ad93'];
   const h=94+rows.length*56+18;
   return '<svg xmlns="http://www.w3.org/2000/svg" width="960" height="'+h+'" viewBox="0 0 960 '+h+'" role="img"><title>Журнал разработки</title><desc>'+esc(rows.map(r=>r.name+' '+r.kind+' '+r.detail+' '+r.date).join('; '))+'</desc><rect x="1" y="1" width="958" height="'+(h-2)+'" rx="18" fill="'+bg+'" stroke="'+line+'"/><g font-family="Segoe UI, Arial, sans-serif"><text x="32" y="36" fill="'+accent+'" font-size="12" font-weight="600" letter-spacing="3">PANTELEEV. / DEV LOG</text><text x="32" y="71" fill="'+fg+'" font-size="27" font-weight="600">Журнал разработки</text><text x="928" y="70" fill="'+muted+'" text-anchor="end" font-size="15">GitHub · UTC</text>'+rows.map((r,i)=>{
     const y=94+i*56;
