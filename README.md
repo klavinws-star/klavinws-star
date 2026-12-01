@@ -34,14 +34,29 @@
 
 [![AdShh — More music. Less noise.](https://raw.githubusercontent.com/klavinws-star/AdShh/main/docs/media/adshh-animated.svg)](https://klavinws-star.github.io/AdShh/)
 
-Нативное приложение для Windows, которое автоматически заглушает рекламные паузы и возвращает звук с продолжением музыки. Компактный медиаплеер, обложки треков, анимированный маскот и локальная статистика.
+**Аудиоассистент для Windows**
 
-**Технологии:** Go, Win32, Windows Core Audio, COM, WinRT, PowerShell, JavaScript, SVG.
+Заглушает рекламные паузы и возвращает звук, когда музыка продолжается. Управление треками, обложки и настройки собраны в компактном приложении.
 
-**Инженерная часть:** управление аудиосессиями, восстановление звука, модульная архитектура, расширение Chromium, установщик и проверка подписанных обновлений. 208 Go-тестов и подтестов, 12 браузерных тестов и 10 проверок обновлений.
+`Go` · `Win32` · `Windows Core Audio` · `JavaScript`
 
-[Интерактивная презентация](https://klavinws-star.github.io/AdShh/) · [Репозиторий](https://github.com/klavinws-star/AdShh) · [Скачать RC 1](https://github.com/klavinws-star/AdShh/releases/tag/v2.0.0-rc.1) · [Архитектура](https://github.com/klavinws-star/AdShh/blob/main/docs/architecture/overview.md)
+<a href="https://klavinws-star.github.io/AdShh/"><img src="assets/project-demo.svg" width="160" alt="Смотреть демо"></a>
+&nbsp;
+<a href="https://github.com/klavinws-star/AdShh"><img src="assets/project-code.svg" width="145" alt="Исходный код"></a>
 
+<details>
+<summary>Архитектура, тестирование и установка</summary>
+
+- Управление аудиосессиями Windows, восстановление звука и модульная архитектура.
+- Интеграция Chromium, COM, WinRT, PowerShell и SVG.
+- Установщик и проверка подписанных пакетов обновлений.
+- 208 Go-тестов и подтестов, 12 браузерных тестов и 10 проверок обновлений (по отчёту RC 1).
+
+[Архитектура](https://github.com/klavinws-star/AdShh/blob/main/docs/architecture/overview.md) · [Скачать предварительный релиз RC 1](https://github.com/klavinws-star/AdShh/releases/tag/v2.0.0-rc.1)
+
+</details>
+
+<p align="center"><img src="assets/section-divider.svg" width="100%" alt=""></p>
 
 ### 02 / Вересник
 
@@ -63,13 +78,22 @@
 
 [![PANTELEEV. — личное пространство моих проектов](assets/panteleev-animated.svg)](https://vladpanteleev.ru/)
 
-Личный сайт-портфолио: презентация работ, опыта и навыков, адаптивная композиция и собственная визуальная система.
+**Личное цифровое портфолио**
 
-[Открыть портфолио](https://vladpanteleev.ru/) · [Интерактивная карточка](https://klavinws-star.github.io/klavinws-star/panteleev/)
+Сайт с моими проектами, опытом и навыками. Адаптивные страницы, интерактивные презентации и собственная визуальная система.
+
+<a href="https://vladpanteleev.ru/"><img src="assets/project-site.svg" width="160" alt="Открыть сайт"></a>
+&nbsp;
+<a href="https://klavinws-star.github.io/klavinws-star/panteleev/"><img src="assets/project-demo.svg" width="160" alt="Смотреть интерактивную карточку"></a>
 
 <p align="center"><img src="assets/section-divider.svg" width="100%" alt=""></p>
 
 ## Связаться со мной
 
-**Telegram:** [@youroutsider](https://t.me/youroutsider)
-**Портфолио:** [vladpanteleev.ru](https://vladpanteleev.ru/)
+Открыт к предложениям о работе и обсуждению проектов.
+
+<a href="https://t.me/youroutsider"><img src="assets/nav-telegram.svg" width="145" alt="Telegram"></a>
+&nbsp;
+<a href="https://vladpanteleev.ru/"><img src="assets/nav-portfolio.svg" width="145" alt="Портфолио"></a>
+
+<sub>[@youroutsider](https://t.me/youroutsider) · [vladpanteleev.ru](https://vladpanteleev.ru/)</sub>
