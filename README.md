@@ -1,17 +1,17 @@
 <div align="center">
 
 <picture>
+<source media="(max-width: 767px) and (prefers-color-scheme: light)" srcset="assets/workspace-mobile-day.svg">
+<source media="(max-width: 767px)" srcset="assets/workspace-mobile.svg">
 <source media="(prefers-color-scheme: light)" srcset="assets/workspace-cat-day.svg">
 <img src="assets/workspace-cat.svg" width="100%" alt="Владислав Пантелеев — веб-разработка и дизайн интерфейсов">
 </picture>
 
-<a href="https://vladpanteleev.ru/"><img src="assets/nav-portfolio.svg" width="224" alt="Портфолио"></a>
+<a href="https://vladpanteleev.ru/"><picture><source media="(max-width: 767px)" srcset="assets/nav-portfolio-mobile.svg"><img src="assets/nav-portfolio.svg" width="28%" alt="Портфолио"></picture></a>
 &nbsp;
-<a href="https://t.me/youroutsider"><img src="assets/nav-telegram.svg" width="224" alt="Telegram"></a>
+<a href="https://t.me/youroutsider"><picture><source media="(max-width: 767px)" srcset="assets/nav-telegram-mobile.svg"><img src="assets/nav-telegram.svg" width="28%" alt="Telegram"></picture></a>
 &nbsp;
-<a href="#избранные-проекты"><img src="assets/nav-projects.svg" width="224" alt="Проекты"></a>
-
-<p><img src="assets/availability-note.svg" width="310" alt="Открыт к предложениям о работе"></p>
+<a href="#избранные-проекты"><picture><source media="(max-width: 767px)" srcset="assets/nav-projects-mobile.svg"><img src="assets/nav-projects.svg" width="28%" alt="Проекты"></picture></a>
 
 </div>
 
@@ -47,11 +47,11 @@
 [![AdShh — More music. Less noise.](https://raw.githubusercontent.com/klavinws-star/AdShh/main/docs/media/adshh-animated.svg)](https://klavinws-star.github.io/AdShh/)
 
 <p align="center">
-<a href="https://klavinws-star.github.io/AdShh/"><img src="assets/adshh-action-demo.svg" width="224" alt="Демонстрация"></a>
+<a href="https://klavinws-star.github.io/AdShh/"><picture><source media="(max-width: 767px)" srcset="assets/adshh-action-demo-mobile.svg"><img src="assets/adshh-action-demo.svg" width="28%" alt="Демонстрация"></picture></a>
 &nbsp;
-<a href="https://github.com/klavinws-star/AdShh"><img src="assets/adshh-action-code.svg" width="224" alt="Исходный код"></a>
+<a href="https://github.com/klavinws-star/AdShh"><picture><source media="(max-width: 767px)" srcset="assets/adshh-action-code-mobile.svg"><img src="assets/adshh-action-code.svg" width="28%" alt="Исходный код"></picture></a>
 &nbsp;
-<a href="https://github.com/klavinws-star/AdShh/releases/tag/v2.0.0-rc.1"><img src="assets/adshh-action-download.svg" width="224" alt="Скачать RC 1"></a>
+<a href="https://github.com/klavinws-star/AdShh/releases/tag/v2.0.0-rc.1"><picture><source media="(max-width: 767px)" srcset="assets/adshh-action-download-mobile.svg"><img src="assets/adshh-action-download.svg" width="28%" alt="Скачать RC 1"></picture></a>
 </p>
 
 <p align="center"><sub>Go · Win32 · Windows Core Audio &nbsp; / &nbsp; <a href="https://github.com/klavinws-star/AdShh/blob/main/docs/architecture/overview.md">Архитектура</a> &nbsp; · &nbsp; <a href="https://github.com/klavinws-star/AdShh/blob/main/RC1-ACCEPTANCE.md">Тестирование</a></sub></p>
@@ -66,11 +66,11 @@
 
 
 <p align="center">
-<a href="https://veresnik.netlify.app/"><img src="assets/veresnik-action-site.svg" width="224" alt="Открыть сайт"></a>
+<a href="https://veresnik.netlify.app/"><picture><source media="(max-width: 767px)" srcset="assets/veresnik-action-site-mobile.svg"><img src="assets/veresnik-action-site.svg" width="28%" alt="Открыть сайт"></picture></a>
 &nbsp;
-<a href="https://klavinws-star.github.io/klavinws-star/veresnik/"><img src="assets/veresnik-action-demo.svg" width="224" alt="Презентация"></a>
+<a href="https://klavinws-star.github.io/klavinws-star/veresnik/"><picture><source media="(max-width: 767px)" srcset="assets/veresnik-action-demo-mobile.svg"><img src="assets/veresnik-action-demo.svg" width="28%" alt="Презентация"></picture></a>
 &nbsp;
-<a href="https://github.com/klavinws-star/veresnik"><img src="assets/veresnik-action-code.svg" width="224" alt="Исходный код"></a>
+<a href="https://github.com/klavinws-star/veresnik"><picture><source media="(max-width: 767px)" srcset="assets/veresnik-action-code-mobile.svg"><img src="assets/veresnik-action-code.svg" width="28%" alt="Исходный код"></picture></a>
 </p>
 
 <p align="center"><sub>HTML · CSS · JavaScript · Node.js &nbsp; / &nbsp; <a href="https://github.com/klavinws-star/veresnik/blob/main/docs/ARCHITECTURE.md">Архитектура</a> &nbsp; · &nbsp; <a href="https://github.com/klavinws-star/veresnik/blob/main/docs/TESTING.md">Тестирование</a></sub></p>
@@ -84,9 +84,9 @@
 [![PANTELEEV. — личное пространство моих проектов](assets/panteleev-animated.svg)](https://vladpanteleev.ru/)
 
 <p align="center">
-<a href="https://vladpanteleev.ru/"><img src="assets/portfolio-action-site.svg" width="224" alt="Открыть сайт"></a>
+<a href="https://vladpanteleev.ru/"><picture><source media="(max-width: 767px)" srcset="assets/portfolio-action-site-mobile.svg"><img src="assets/portfolio-action-site.svg" width="28%" alt="Открыть сайт"></picture></a>
 &nbsp;
-<a href="https://klavinws-star.github.io/klavinws-star/panteleev/"><img src="assets/portfolio-action-demo.svg" width="224" alt="Презентация"></a>
+<a href="https://klavinws-star.github.io/klavinws-star/panteleev/"><picture><source media="(max-width: 767px)" srcset="assets/portfolio-action-demo-mobile.svg"><img src="assets/portfolio-action-demo.svg" width="28%" alt="Презентация"></picture></a>
 </p>
 
 <p align="center"><sub>HTML · CSS · Vanilla JavaScript · Node.js · RU/EN</sub></p>
