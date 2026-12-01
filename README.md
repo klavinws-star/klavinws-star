@@ -2,7 +2,7 @@
 
 <img src="assets/workspace-cat.svg" width="100%" alt="Владислав Пантелеев — веб-разработка и дизайн интерфейсов">
 
-<a href="https://panteleev.netlify.app/"><img src="assets/nav-portfolio.svg" width="23%" alt="Портфолио"></a>
+<a href="https://vladpanteleev.ru/"><img src="assets/nav-portfolio.svg" width="23%" alt="Портфолио"></a>
 &nbsp;
 <a href="https://t.me/youroutsider"><img src="assets/nav-telegram.svg" width="23%" alt="Telegram"></a>
 &nbsp;
@@ -61,15 +61,15 @@
 
 ### 03 / PANTELEEV.
 
-[![PANTELEEV. — личное пространство моих проектов](assets/panteleev-animated.svg)](https://panteleev.netlify.app/)
+[![PANTELEEV. — личное пространство моих проектов](assets/panteleev-animated.svg)](https://vladpanteleev.ru/)
 
 Личный сайт-портфолио: презентация работ, опыта и навыков, адаптивная композиция и собственная визуальная система.
 
-[Открыть портфолио](https://panteleev.netlify.app/) · [Интерактивная карточка](https://klavinws-star.github.io/klavinws-star/panteleev/)
+[Открыть портфолио](https://vladpanteleev.ru/) · [Интерактивная карточка](https://klavinws-star.github.io/klavinws-star/panteleev/)
 
 <p align="center"><img src="assets/section-divider.svg" width="100%" alt=""></p>
 
 ## Связаться со мной
 
 **Telegram:** [@youroutsider](https://t.me/youroutsider)
-**Портфолио:** [panteleev.netlify.app](https://panteleev.netlify.app/)
+**Портфолио:** [vladpanteleev.ru](https://vladpanteleev.ru/)
