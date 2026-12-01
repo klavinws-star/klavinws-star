@@ -76,12 +76,12 @@
 
 <br>
 
-## Связаться со мной
+### Связаться со мной
 
-<p align="center">Открыт к предложениям о работе и обсуждению проектов.</p>
+Открыт к предложениям о работе. Обсудим ваши задачи в Telegram.
 
-<p align="center">
-<a href="https://t.me/youroutsider"><img src="assets/contact-action-telegram.svg" width="310" alt="Написать в Telegram — @youroutsider"></a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://vladpanteleev.ru/"><img src="assets/contact-action-portfolio.svg" width="310" alt="Посмотреть портфолио — vladpanteleev.ru"></a>
+<p align="left">
+<a href="https://t.me/youroutsider"><img src="assets/contact-inline-telegram.svg" width="266" alt="Telegram — @youroutsider"></a>
+&nbsp;&nbsp;
+<a href="https://vladpanteleev.ru/"><img src="assets/contact-inline-portfolio.svg" width="286" alt="Портфолио — vladpanteleev.ru"></a>
 </p>
