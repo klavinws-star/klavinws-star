@@ -96,6 +96,6 @@
 <p align="center">Открыт к предложениям о работе и обсуждению проектов.</p>
 
 <p align="center">
-<a href="https://t.me/youroutsider"><img src="assets/contact-action-telegram.svg" width="246" alt="Написать в Telegram — @youroutsider"></a>
-<a href="https://vladpanteleev.ru/"><img src="assets/portfolio-action-site.svg" width="246" alt="Открыть сайт — vladpanteleev.ru"></a>
+<a href="https://t.me/youroutsider"><img src="assets/contact-action-telegram.svg" width="340" alt="Написать в Telegram — @youroutsider"></a>
+<a href="https://vladpanteleev.ru/"><img src="assets/contact-action-portfolio.svg" width="340" alt="Посмотреть портфолио — vladpanteleev.ru"></a>
 </p>
