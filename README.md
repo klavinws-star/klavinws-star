@@ -44,7 +44,7 @@
 
 <a href="https://klavinws-star.github.io/AdShh/">
 <picture>
-<source media="(max-width: 1000px)" srcset="assets/project-adshh-mobile.svg">
+<source media="(max-width: 1000px)" srcset="assets/project-adshh-mobile-v7.svg">
 <img src="https://raw.githubusercontent.com/klavinws-star/AdShh/main/docs/media/adshh-animated.svg" width="100%" alt="AdShh — More music. Less noise.">
 </picture>
 </a>
@@ -63,7 +63,7 @@ Go · Win32 · Windows Core Audio
 
 <a href="https://klavinws-star.github.io/klavinws-star/veresnik/">
 <picture>
-<source media="(max-width: 1000px)" srcset="assets/project-veresnik-mobile.svg">
+<source media="(max-width: 1000px)" srcset="assets/project-veresnik-mobile-v7.svg">
 <img src="https://raw.githubusercontent.com/klavinws-star/veresnik/main/docs/showcase/cover.svg" width="100%" alt="Вересник — анимированная презентация мастерской">
 </picture>
 </a>
@@ -84,7 +84,7 @@ HTML · CSS · JavaScript · Node.js
 
 <a href="https://vladpanteleev.ru/">
 <picture>
-<source media="(max-width: 1000px)" srcset="assets/project-panteleev-mobile.svg">
+<source media="(max-width: 1000px)" srcset="assets/project-panteleev-mobile-v7.svg">
 <img src="assets/panteleev-animated.svg" width="100%" alt="PANTELEEV. — личное пространство моих проектов">
 </picture>
 </a>
