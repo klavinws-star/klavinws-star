@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="88" viewBox="0 0 360 88" role="img" aria-label="Портфолио">
+ <defs>
+  <linearGradient id="base-portfolio" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#51363e"/><stop offset=".48" stop-color="#3b2932"/><stop offset="1" stop-color="#2e232b"/></linearGradient>
+  <linearGradient id="well-portfolio" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#211920"/><stop offset="1" stop-color="#35262d"/></linearGradient>
+  <linearGradient id="key-portfolio" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#5e4146"/><stop offset="1" stop-color="#3b2a32"/></linearGradient>
+ </defs>
+ <style>
+ .signal{animation:lamp-portfolio 5s ease-in-out infinite}@keyframes lamp-portfolio{0%,100%{opacity:1}50%{opacity:.45}}
+ .paper{animation:paper-portfolio 7s ease-in-out infinite}@keyframes paper-portfolio{0%,100%,65%{transform:translateY(0)}76%,83%{transform:translateY(-2px)}}
+ .plane{animation:plane-portfolio 6s ease-in-out infinite}@keyframes plane-portfolio{0%,100%,60%{transform:translate(0,0)}74%,80%{transform:translate(1px,-1px)}}
+ .indicator{animation:indicator-portfolio 8s ease-in-out infinite}@keyframes indicator-portfolio{0%,100%{opacity:.55}35%,65%{opacity:1}}
+ @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+ </style>
+ <path d="M10 6H350L358 14V77L350 85H10L2 77V14Z" fill="#1c161c"/>
+ <path d="M10 3H350L358 11V74L350 82H10L2 74V11Z" fill="url(#base-portfolio)" stroke="#b18a80" stroke-width="1.3"/>
+ <path d="M12 6H348L354 12V73L348 79H12L6 73V12Z" fill="none" stroke="#78535d" stroke-width="1"/>
+ <path d="M11 4H349L356 11" fill="none" stroke="#e1b99b" stroke-opacity=".67" stroke-width="1.2"/>
+ <path d="M6 74 12 80H348L354 74" fill="none" stroke="#21191e" stroke-width="1.8"/>
+ <!-- recessed miniature object bay -->
+ <path d="M16 12H84L90 18V66L84 72H16L11 67V17Z" fill="url(#well-portfolio)" stroke="#1c161c" stroke-width="1.6"/>
+ <path d="M15 68 18 71H83L89 65V19" fill="none" stroke="#b28679" stroke-opacity=".6"/>
+ <path d="M17 60H85M17 64H85" stroke="#6e4852" stroke-width=".65" opacity=".6"/>
+ <ellipse cx="50" cy="66" rx="25" ry="3" fill="#171219" opacity=".55"/>
+ <g transform="translate(22 7) scale(.91)"><g stroke="#21171c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+<path d="M4 20 24 11 57 19 39 30Z" fill="#654048"/><path d="M4 20v29l35 11V30Z" fill="#9a6260"/><path d="m39 30 18-11v30L39 60Z" fill="#684046"/>
+<g class="paper"><path d="M9 22V10l16-5 24 8v22L26 42 9 35Z" fill="#c7957b"/><path d="M14 13 27 9l17 6v20l-16 5-14-6Z" fill="#ecd1a8"/><path d="m29 11 0 7 11 4" fill="none" stroke="#b98a79"/><path d="m18 27 6-7 6 8 4-4 7 8-12 5Z" fill="#98636a" stroke="none"/><path d="m18 16 6-2" stroke="#a77b70"/></g><path d="M4 29 22 35 26 31 39 35v25L4 49Z" fill="#c08a74"/><path d="M7 33 21 38 26 35 35 38v17L8 47Z" fill="#b57c70" stroke="none"/><path d="m10 46 12 4" stroke="#e8b993"/><path d="m42 36 11-7v17l-11 7Z" fill="#805052" stroke="none"/><path d="M12 32 19 34" stroke="#f4d0a6"/><path d="M33 8l5 2v8l-3 1-3-1v-5" fill="none" stroke="#e9bc91" stroke-width="1.3"/><path d="M27 44l2-4 3 3 3-2 2 4v5l-5 2-5-3z" fill="#51343b" stroke="none"/><path d="M29 46h1m4 0h1" stroke="#efc69f" stroke-width=".8"/></g></g>
+ <path d="M99 18V66" stroke="#805963" stroke-width="1"/><path d="M101 18V66" stroke="#21191e" stroke-width="1"/>
+ <text x="115" y="50" font-family="Arial,DejaVu Sans,sans-serif" font-size="25" font-weight="700" letter-spacing="-.3" fill="#f3d9b8">Портфолио</text>
+ <!-- tactile action key -->
+ <path d="M320 27H343L348 32V55L343 60H320L315 55V32Z" fill="#231a22" stroke="#8d6465" stroke-width="1"/>
+ <path d="M321 29H342L345 32V53L342 56H321L318 53V32Z" fill="url(#key-portfolio)" stroke="#b48a7b" stroke-width=".85"/>
+ <path d="M321 30H342" stroke="#d7ac90" stroke-opacity=".65"/>
+ <path d="M326 49 337 38M326 38H337V49" fill="none" stroke="#f0d1ae" stroke-width="2.1" stroke-linecap="square"/>
+ <path d="M115 67H298" stroke="#211a22" stroke-width="1"/>
+ <path d="M115 68H298" stroke="#8b6067" stroke-opacity=".42" stroke-width="1"/>
+ <path d="M115 67H139" stroke="#b28177" stroke-width="1.5"/>
+ <g class="indicator"><rect x="289" y="65" width="4" height="3" rx=".4" fill="#d3a279"/><rect x="295" y="65" width="3" height="3" rx=".4" fill="#8f6965"/></g>
+ </svg>
