@@ -7,23 +7,23 @@
 <img src="assets/workspace-cat.svg" width="100%" alt="Владислав Пантелеев — веб-разработка и дизайн интерфейсов">
 </picture>
 
-<a href="https://vladpanteleev.ru/"><picture><source media="(max-width: 1000px)" srcset="assets/nav-portfolio-mobile.svg"><img src="assets/nav-portfolio.svg" width="30%" alt="Портфолио"></picture></a>&nbsp;<a href="https://t.me/youroutsider"><picture><source media="(max-width: 1000px)" srcset="assets/nav-telegram-mobile.svg"><img src="assets/nav-telegram.svg" width="30%" alt="Telegram"></picture></a>&nbsp;<a href="#избранные-проекты"><picture><source media="(max-width: 1000px)" srcset="assets/nav-projects-mobile.svg"><img src="assets/nav-projects.svg" width="30%" alt="Проекты"></picture></a>
+<a href="https://vladpanteleev.ru/"><picture><source media="(max-width: 1000px)" srcset="assets/nav-portfolio-mobile-v8.svg"><img src="assets/nav-portfolio.svg" width="30%" alt="Портфолио"></picture></a>&nbsp;<a href="https://t.me/youroutsider"><picture><source media="(max-width: 1000px)" srcset="assets/nav-telegram-mobile-v8.svg"><img src="assets/nav-telegram.svg" width="30%" alt="Telegram"></picture></a>&nbsp;<a href="#избранные-проекты"><picture><source media="(max-width: 1000px)" srcset="assets/nav-projects-mobile-v8.svg"><img src="assets/nav-projects.svg" width="30%" alt="Проекты"></picture></a>
 
 </div>
 
 ## Обо мне
 
-Создаю сайты и приложения: от идеи до публикации.
+Разрабатываю сайты и приложения, проектирую интерфейсы. От прототипа до работающего продукта.
 
 <picture>
-<source media="(max-width: 1000px) and (prefers-color-scheme: light)" srcset="assets/skills-mobile-light.svg">
-<source media="(max-width: 1000px)" srcset="assets/skills-mobile.svg">
+<source media="(max-width: 1000px) and (prefers-color-scheme: light)" srcset="assets/skills-mobile-v8-light.svg">
+<source media="(max-width: 1000px)" srcset="assets/skills-mobile-v8.svg">
 <source media="(prefers-color-scheme: light)" srcset="assets/skills-wide-light.svg">
 <img src="assets/skills-wide.svg" width="100%" alt="Web, UI/UX, Desktop, AI и инструменты">
 </picture>
 
 <details>
-<summary>Подробнее обо мне, навыках и подходе к работе</summary>
+<summary>Опыт и инструменты</summary>
 
 <p align="center"><img src="assets/about-me.svg" width="100%" alt="Подход к работе и технологии"></p>
 
@@ -40,7 +40,7 @@
 
 ### AdShh
 
-Аудиоассистент Windows: заглушение рекламных пауз и медиаконтроль. **RC 1.**
+Аудиоассистент для Windows. Заглушает рекламные паузы и возвращает звук при продолжении музыки. Предварительный релиз RC 1.
 
 <a href="https://klavinws-star.github.io/AdShh/">
 <picture>
@@ -50,16 +50,16 @@
 </a>
 
 <p align="center">
-<a href="https://klavinws-star.github.io/AdShh/"><picture><source media="(max-width: 1000px)" srcset="assets/adshh-action-demo-mobile.svg"><img src="assets/adshh-action-demo.svg" width="30%" alt="Демонстрация"></picture></a>&nbsp;<a href="https://github.com/klavinws-star/AdShh"><picture><source media="(max-width: 1000px)" srcset="assets/adshh-action-code-mobile.svg"><img src="assets/adshh-action-code.svg" width="30%" alt="Исходный код"></picture></a>&nbsp;<a href="https://github.com/klavinws-star/AdShh/releases/tag/v2.0.0-rc.1"><picture><source media="(max-width: 1000px)" srcset="assets/adshh-action-download-mobile.svg"><img src="assets/adshh-action-download.svg" width="30%" alt="Скачать RC 1"></picture></a>
+<a href="https://klavinws-star.github.io/AdShh/"><picture><source media="(max-width: 1000px)" srcset="assets/adshh-action-demo-mobile-v8.svg"><img src="assets/adshh-action-demo.svg" width="30%" alt="Демонстрация"></picture></a>&nbsp;<a href="https://github.com/klavinws-star/AdShh"><picture><source media="(max-width: 1000px)" srcset="assets/adshh-action-code-mobile-v8.svg"><img src="assets/adshh-action-code.svg" width="30%" alt="Исходный код"></picture></a>&nbsp;<a href="https://github.com/klavinws-star/AdShh/releases/tag/v2.0.0-rc.1"><picture><source media="(max-width: 1000px)" srcset="assets/adshh-action-download-mobile-v8.svg"><img src="assets/adshh-action-download.svg" width="30%" alt="Скачать RC 1"></picture></a>
 </p>
 
 Go · Win32 · Windows Core Audio
 
-<a href="https://github.com/klavinws-star/AdShh/blob/main/docs/architecture/overview.md">Архитектура</a> · <a href="https://github.com/klavinws-star/AdShh/blob/main/RC1-ACCEPTANCE.md">Тестирование</a>
+[Архитектура](https://github.com/klavinws-star/AdShh/blob/main/docs/architecture/overview.md) · [Тесты](https://github.com/klavinws-star/AdShh/blob/main/RC1-ACCEPTANCE.md)
 
 ### Вересник
 
-Сайт мастерской: каталог, фильтры и подборка заказа.
+Сайт мастерской изделий из можжевельника. Каталог, фильтры и подборка для заказа напрямую у мастера.
 
 <a href="https://klavinws-star.github.io/klavinws-star/veresnik/">
 <picture>
@@ -69,7 +69,7 @@ Go · Win32 · Windows Core Audio
 </a>
 
 <p align="center">
-<a href="https://veresnik.netlify.app/"><picture><source media="(max-width: 1000px)" srcset="assets/veresnik-action-site-mobile.svg"><img src="assets/veresnik-action-site.svg" width="30%" alt="Открыть сайт"></picture></a>&nbsp;<a href="https://klavinws-star.github.io/klavinws-star/veresnik/"><picture><source media="(max-width: 1000px)" srcset="assets/veresnik-action-demo-mobile.svg"><img src="assets/veresnik-action-demo.svg" width="30%" alt="Презентация"></picture></a>&nbsp;<a href="https://github.com/klavinws-star/veresnik"><picture><source media="(max-width: 1000px)" srcset="assets/veresnik-action-code-mobile.svg"><img src="assets/veresnik-action-code.svg" width="30%" alt="Исходный код"></picture></a>
+<a href="https://veresnik.netlify.app/"><picture><source media="(max-width: 1000px)" srcset="assets/veresnik-action-site-mobile-v8.svg"><img src="assets/veresnik-action-site.svg" width="30%" alt="Открыть сайт"></picture></a>&nbsp;<a href="https://klavinws-star.github.io/klavinws-star/veresnik/"><picture><source media="(max-width: 1000px)" srcset="assets/veresnik-action-demo-mobile-v8.svg"><img src="assets/veresnik-action-demo.svg" width="30%" alt="Презентация"></picture></a>&nbsp;<a href="https://github.com/klavinws-star/veresnik"><picture><source media="(max-width: 1000px)" srcset="assets/veresnik-action-code-mobile-v8.svg"><img src="assets/veresnik-action-code.svg" width="30%" alt="Исходный код"></picture></a>
 </p>
 
 HTML · CSS · JavaScript · Node.js
@@ -80,7 +80,7 @@ HTML · CSS · JavaScript · Node.js
 
 ### PANTELEEV.
 
-Двуязычные кейсы и интерактивные демонстрации.
+Личное портфолио: веб-проекты, двуязычные кейсы и интерактивные презентации.
 
 <a href="https://vladpanteleev.ru/">
 <picture>
@@ -90,7 +90,7 @@ HTML · CSS · JavaScript · Node.js
 </a>
 
 <p align="center">
-<a href="https://vladpanteleev.ru/"><picture><source media="(max-width: 1000px)" srcset="assets/portfolio-action-site-mobile.svg"><img src="assets/portfolio-action-site.svg" width="30%" alt="Открыть сайт"></picture></a>&nbsp;<a href="https://klavinws-star.github.io/klavinws-star/panteleev/"><picture><source media="(max-width: 1000px)" srcset="assets/portfolio-action-demo-mobile.svg"><img src="assets/portfolio-action-demo.svg" width="30%" alt="Презентация"></picture></a>
+<a href="https://vladpanteleev.ru/"><picture><source media="(max-width: 1000px)" srcset="assets/portfolio-action-site-mobile-v8.svg"><img src="assets/portfolio-action-site.svg" width="30%" alt="Открыть сайт"></picture></a>&nbsp;<a href="https://klavinws-star.github.io/klavinws-star/panteleev/"><picture><source media="(max-width: 1000px)" srcset="assets/portfolio-action-demo-mobile-v8.svg"><img src="assets/portfolio-action-demo.svg" width="30%" alt="Презентация"></picture></a>
 </p>
 
 HTML · CSS · Vanilla JavaScript · Node.js · RU/EN
@@ -120,12 +120,12 @@ HTML · CSS · Vanilla JavaScript · Node.js · RU/EN
 
 </details>
 
-<sub>Данные из публичных репозиториев GitHub · последние зафиксированные обновления</sub>
+История основана на публичных Git-коммитах.
 
 ## Связаться со мной
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/contact-card-light.svg"><img src="assets/contact-card.svg" width="100%" alt="Открыт к работе"></picture>
+<picture><source media="(max-width: 1000px) and (prefers-color-scheme: light)" srcset="assets/contact-mobile-v8-light.svg"><source media="(max-width: 1000px)" srcset="assets/contact-mobile-v8.svg"><source media="(prefers-color-scheme: light)" srcset="assets/contact-card-light.svg"><img src="assets/contact-card.svg" width="100%" alt="Открыт к работе"></picture>
 
 <p align="center">
-<a href="https://t.me/youroutsider"><picture><source media="(max-width: 1000px)" srcset="assets/contact-telegram-compact.svg"><img src="assets/contact-primary-telegram.svg" width="46%" alt="Написать в Telegram — @youroutsider"></picture></a>&nbsp;<a href="https://vladpanteleev.ru/"><picture><source media="(max-width: 1000px)" srcset="assets/contact-portfolio-compact.svg"><img src="assets/contact-secondary-portfolio.svg" width="46%" alt="Открыть портфолио — vladpanteleev.ru"></picture></a>
+<a href="https://t.me/youroutsider"><picture><source media="(max-width: 1000px)" srcset="assets/contact-telegram-v8.svg"><img src="assets/contact-primary-telegram.svg" width="46%" alt="Написать в Telegram — @youroutsider"></picture></a>&nbsp;<a href="https://vladpanteleev.ru/"><picture><source media="(max-width: 1000px)" srcset="assets/contact-portfolio-v8.svg"><img src="assets/contact-secondary-portfolio.svg" width="46%" alt="Открыть портфолио — vladpanteleev.ru"></picture></a>
 </p>
