@@ -13,21 +13,7 @@
 
 ## Обо мне
 
-Разрабатываю сайты и приложения, проектирую интерфейсы. От прототипа до работающего продукта.
-
 <p align="center"><picture><source media="(max-width: 1000px) and (pointer: coarse)" srcset="assets/about-me.svg"><img src="assets/about-workshop-v25.svg" width="100%" alt="Подход к работе и технологии"></picture></p>
-
-<details>
-<summary>Опыт и инструменты</summary>
-
-Занимаюсь веб-разработкой, дизайном интерфейсов и автоматизацией. Создаю адаптивные сайты и прикладные приложения: от идеи и прототипа до тестирования и публикации.
-
-- **Разработка:** HTML, CSS, JavaScript, Node.js, REST API.
-- **Дизайн:** Figma, прототипирование, UI/UX, Photoshop, Lightroom.
-- **Инструменты:** Git, GitHub, Chrome DevTools, Playwright, PowerShell.
-- **Desktop-проекты:** Go, Win32 и Windows Core Audio в AdShh.
-
-</details>
 
 ## Избранные проекты
 
