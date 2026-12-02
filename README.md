@@ -15,13 +15,6 @@
 
 Разрабатываю сайты и приложения, проектирую интерфейсы. От прототипа до работающего продукта.
 
-<picture>
-<source media="(max-width: 1000px) and (prefers-color-scheme: light)" srcset="assets/skills-v9-light.svg">
-<source media="(max-width: 1000px)" srcset="assets/skills-v9.svg">
-<source media="(prefers-color-scheme: light)" srcset="assets/skills-wide-light.svg">
-<img src="assets/skills-wide.svg" width="100%" alt="Web, UI/UX, Desktop, AI и инструменты">
-</picture>
-
 <p align="center"><picture><source media="(max-width: 1000px) and (pointer: coarse)" srcset="assets/about-me.svg"><img src="assets/about-workshop-v25.svg" width="100%" alt="Подход к работе и технологии"></picture></p>
 
 <details>
