@@ -61,7 +61,7 @@ Go · Win32 · Windows Core Audio
 
 Интерактивные формы для ChatGPT и визуальный конструктор анкет. Выбор, комментарии и единая отправка.
 
-<a href="https://klavinws-star.github.io/ChoiceForm/"><img src="assets/project-choiceform-half.svg" width="49%" alt="ChoiceForm — Меньше текста. Больше выбора."></a>
+<a href="https://klavinws-star.github.io/ChoiceForm/"><img src="assets/project-choiceform-compact-v2.svg" width="49%" alt="ChoiceForm — Меньше текста. Больше выбора."></a>
 
 [Демонстрация](https://klavinws-star.github.io/ChoiceForm/) · [Конструктор](https://klavinws-star.github.io/ChoiceForm/builder.html) · [Исходный код](https://github.com/klavinws-star/ChoiceForm)
 

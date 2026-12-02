@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="220" viewBox="0 0 440 220" role="img" aria-labelledby="title desc">
+<title id="title">ChoiceForm — интерактивные формы</title><desc id="desc">Компактная карточка проекта с миниатюрой интерфейса и анимированным подтверждением выбора.</desc>
+<defs>
+ <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#211e29"/><stop offset="1" stop-color="#15141a"/></linearGradient>
+ <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2b2733"/><stop offset="1" stop-color="#201e27"/></linearGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e4daff"/><stop offset="1" stop-color="#b5a0e3"/></linearGradient>
+ <radialGradient id="wash" cx="1" cy="0" r=".8"><stop stop-color="#aa8cda" stop-opacity=".13"/><stop offset="1" stop-color="#aa8cda" stop-opacity="0"/></radialGradient>
+ <style>text{font-family:Inter,system-ui,-apple-system,'Segoe UI',sans-serif}.tick{stroke-dasharray:13;stroke-dashoffset:0;animation:draw 6s ease-in-out infinite}.active{animation:select 6s ease-in-out infinite}@keyframes draw{0%,100%{stroke-dashoffset:0}9%,19%{stroke-dashoffset:13}34%,92%{stroke-dashoffset:0}}@keyframes select{0%,100%{opacity:1}12%{opacity:.55}34%,92%{opacity:1}}@media(prefers-reduced-motion:reduce){.tick,.active{animation:none}}</style>
+</defs>
+<rect x=".75" y=".75" width="438.5" height="218.5" rx="17" fill="url(#base)" stroke="#423b4c" stroke-width="1.5"/>
+<rect x="2" y="2" width="436" height="216" rx="16" fill="url(#wash)"/>
+<!-- Identity -->
+<rect x="20" y="22" width="34" height="34" rx="10" fill="url(#accent)"/>
+<g transform="translate(26 28)" fill="none" stroke="#34283f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="1" width="8" height="8" rx="2.3"/><path d="m3 5 2 2 3-4M13 5h8"/><rect x="1" y="13" width="8" height="8" rx="2.3"/><path d="M13 17h8"/></g>
+<text x="64" y="36" font-size="9.5" font-weight="650" fill="#d5c7ed" letter-spacing="1.15">MCP APPS</text>
+<text x="64" y="49" font-size="10" fill="#a8a0b6">ChatGPT extension</text>
+<text x="19" y="96" font-size="29.5" font-weight="750" fill="#f7f4fb" letter-spacing="-1.6">Choice<tspan fill="#d1bef7">Form</tspan></text>
+<text x="21" y="119" font-size="12" font-weight="520" fill="#cfc6d9">Меньше текста.</text><text x="21" y="135" font-size="12" font-weight="520" fill="#cfc6d9">Больше выбора.</text>
+<g transform="translate(21 151)"><rect width="58" height="21" rx="6" fill="#2a2533" stroke="#493e58"/><text x="29" y="14" text-anchor="middle" font-size="9.5" font-weight="600" fill="#d3c4f1">Studio</text><rect x="65" width="83" height="21" rx="6" fill="#24212b" stroke="#403949"/><text x="106.5" y="14" text-anchor="middle" font-size="9.5" fill="#bdb3ca">Interactive UI</text></g>
+<!-- Product interface -->
+<rect x="215" y="25" width="205" height="149" rx="12" fill="#0e0d12" opacity=".55"/>
+<g transform="translate(213 21)">
+<rect width="205" height="149" rx="12" fill="url(#panel)" stroke="#51475f"/>
+<path d="M0 26h205" stroke="#453b51"/>
+<g fill="#897b9c"><circle cx="13" cy="13" r="2.5"/><circle cx="22" cy="13" r="2.5" opacity=".65"/><circle cx="31" cy="13" r="2.5" opacity=".4"/></g>
+<text x="43" y="16" font-size="9" fill="#c4b8d5">ChoiceForm / preview</text>
+<text x="12" y="45" font-size="11.5" font-weight="650" fill="#f3eff8">Какой стиль вам ближе?</text>
+<g class="active"><rect x="11" y="55" width="183" height="25" rx="6" fill="#393047" stroke="#9984bd"/>
+<circle cx="23" cy="67.5" r="4.7" fill="none" stroke="#dfcdfa" stroke-width="1.2"/><circle cx="23" cy="67.5" r="2.3" fill="#dfcdfa"/>
+<text x="34" y="71" font-size="10.5" fill="#f0e9fb" font-weight="550">Минимализм</text>
+<path class="tick" d="m179 67 3 3 6-7" fill="none" stroke="#d7c6f5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="11" y="85" width="183" height="24" rx="6" fill="#27242e" stroke="#433b50"/><circle cx="23" cy="97" r="4.7" fill="none" stroke="#8c809c" stroke-width="1.2"/><text x="34" y="100.5" font-size="10.5" fill="#c9bfd4">Современный</text>
+<text x="12" y="130" font-size="9" fill="#a9a0b5">1 выбран</text><rect x="91" y="117" width="103" height="23" rx="6" fill="url(#accent)"/><text x="142.5" y="132" font-size="10" text-anchor="middle" fill="#30223e" font-weight="700">Подтвердить</text>
+</g>
+<path d="M20 184h400" stroke="#40384b"/>
+<g transform="translate(21 196)"><rect width="7" height="7" rx="2" fill="#ac98cc"/><text x="14" y="7.5" font-size="10" fill="#b4a9c2">Node.js</text><circle cx="60" cy="4" r="1.7" fill="#84768f"/><text x="69" y="7.5" font-size="10" fill="#b4a9c2">MCP</text></g>
+<text x="401" y="204" text-anchor="end" font-size="10.5" font-weight="600" fill="#d6c6ef">Открыть проект</text><path d="M408 203l7-7m-6 0h6v6" fill="none" stroke="#d6c6ef" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
