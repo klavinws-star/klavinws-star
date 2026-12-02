@@ -13,11 +13,17 @@
 
 <p align="center"><picture><source media="(max-width: 1000px) and (pointer: coarse)" srcset="assets/about-me.svg"><img src="assets/about-workshop-v25.svg" width="100%" alt="Подход к работе и технологии"></picture></p>
 
-## Избранные проекты
+<a name="избранные-проекты"></a>
 
-### AdShh
+<h2><picture><source media="(max-width: 1000px)" srcset="assets/typography-v1/projects-mobile.svg"><img src="assets/typography-v1/projects.svg" width="100%" alt="Избранные проекты"></picture></h2>
 
-Аудиоассистент для Windows. Заглушает рекламные паузы и возвращает звук при продолжении музыки. Предварительный релиз RC 1.
+<a name="adshh"></a>
+
+<h3><picture><source media="(max-width: 1000px)" srcset="assets/typography-v1/adshh-mobile.svg"><img src="assets/typography-v1/adshh.svg" width="100%" alt="AdShh"></picture></h3>
+
+**Аудиоассистент для Windows.** Заглушает рекламные паузы и возвращает звук, когда музыка продолжается. Доступен предварительный релиз RC 1.
+
+**Технологии:** Go · Win32 · Windows Core Audio
 
 <a href="https://klavinws-star.github.io/AdShh/">
 <picture>
@@ -30,13 +36,15 @@
 <a href="https://klavinws-star.github.io/AdShh/"><picture><source media="(max-width: 1000px) and (prefers-color-scheme: light)" srcset="assets/adshh-action-demo-mobile-v12-light.svg"><source media="(max-width: 1000px)" srcset="assets/adshh-action-demo-mobile-v12.svg"><img src="assets/adshh-action-demo-compact-v2.svg" width="30%" alt="Демонстрация"></picture></a>&nbsp;<a href="https://github.com/klavinws-star/AdShh"><picture><source media="(max-width: 1000px) and (prefers-color-scheme: light)" srcset="assets/adshh-action-code-mobile-v12-light.svg"><source media="(max-width: 1000px)" srcset="assets/adshh-action-code-mobile-v12.svg"><img src="assets/adshh-action-code-compact-v2.svg" width="30%" alt="Исходный код"></picture></a>&nbsp;<a href="https://github.com/klavinws-star/AdShh/releases/tag/v2.0.0-rc.1"><picture><source media="(max-width: 1000px) and (prefers-color-scheme: light)" srcset="assets/adshh-action-download-mobile-v12-light.svg"><source media="(max-width: 1000px)" srcset="assets/adshh-action-download-mobile-v12.svg"><img src="assets/adshh-action-download-compact-v2.svg" width="30%" alt="Скачать RC 1"></picture></a>
 </p>
 
-Go · Win32 · Windows Core Audio
-
 [Архитектура](https://github.com/klavinws-star/AdShh/blob/main/docs/architecture/overview.md) · [Тесты](https://github.com/klavinws-star/AdShh/blob/main/RC1-ACCEPTANCE.md)
 
-### Архангел
+<a name="архангел"></a>
 
-**AI × Desktop** — система управления собственным Windows-компьютером через ChatGPT: приложение, MCP-плагин, сервер связи и веб-интерфейс.
+<h3><picture><source media="(max-width: 1000px)" srcset="assets/typography-v1/arkhangel-mobile.svg"><img src="assets/typography-v1/arkhangel.svg" width="100%" alt="Архангел"></picture></h3>
+
+**Управление собственным ПК через ChatGPT.** Windows-приложение, MCP-плагин, сервер связи и веб-интерфейс объединены в одну систему.
+
+**Технологии:** Go · C# · Node.js · MCP · OAuth · Windows
 
 <a href="https://github.com/klavinws-star/arkhangel"><img src="assets/project-arkhangel-compact-v7.svg" width="100%" alt="Архангел — ChatGPT × PC control"></a>
 
@@ -44,24 +52,27 @@ Go · Win32 · Windows Core Audio
 <a href="https://github.com/klavinws-star/arkhangel"><img src="assets/arkhangel-action-project.svg" width="32%" alt="Проект"></a>&nbsp;<a href="https://github.com/klavinws-star/arkhangel/blob/main/docs/ARCHITECTURE.md"><img src="assets/arkhangel-action-architecture.svg" width="32%" alt="Архитектура"></a>&nbsp;<a href="https://github.com/klavinws-star/arkhangel/blob/main/docs/ROADMAP.md"><img src="assets/arkhangel-action-roadmap.svg" width="32%" alt="Дорожная карта"></a>
 </p>
 
-Go · C# · Node.js · MCP · OAuth · Windows
+**Состояние:** рабочий локальный прототип; облачная интеграция проходит QA. [Результаты проверок](https://github.com/klavinws-star/arkhangel/blob/main/docs/VERIFICATION.md).
 
-**Стадия разработки:** рабочий локальный прототип, облачная интеграция проходит QA. [Результаты проверок](https://github.com/klavinws-star/arkhangel/blob/main/docs/VERIFICATION.md).
+<a name="choiceform"></a>
 
-### ChoiceForm
+<h3><picture><source media="(max-width: 1000px)" srcset="assets/typography-v1/choiceform-mobile.svg"><img src="assets/typography-v1/choiceform.svg" width="100%" alt="ChoiceForm"></picture></h3>
 
-Интерактивные формы для ChatGPT и визуальный конструктор анкет. Выбор, комментарии и единая отправка.
+**Интерактивные формы для ChatGPT.** Выбор вариантов, комментарии и единая отправка ответов. В комплекте — визуальный конструктор анкет.
+
+**Технологии:** Node.js · MCP Apps · HTML / CSS / JavaScript
 
 <a href="https://klavinws-star.github.io/ChoiceForm/"><img src="assets/project-choiceform-compact-v2.svg" width="49%" alt="ChoiceForm — Меньше текста. Больше выбора."></a>
 
-[Демонстрация](https://klavinws-star.github.io/ChoiceForm/) · [Конструктор](https://klavinws-star.github.io/ChoiceForm/builder.html) · [Исходный код](https://github.com/klavinws-star/ChoiceForm)
+**Смотреть:** [Демонстрация](https://klavinws-star.github.io/ChoiceForm/) · [Конструктор](https://klavinws-star.github.io/ChoiceForm/builder.html) · [Исходный код](https://github.com/klavinws-star/ChoiceForm)
 
-Node.js · MCP Apps · HTML / CSS / JS
+<a name="вересник"></a>
 
+<h3><picture><source media="(max-width: 1000px)" srcset="assets/typography-v1/veresnik-mobile.svg"><img src="assets/typography-v1/veresnik.svg" width="100%" alt="Вересник"></picture></h3>
 
-### Вересник
+**Сайт ремесленной мастерской.** Каталог изделий из можжевельника, фильтры и подборка для заказа напрямую у мастера.
 
-Сайт мастерской изделий из можжевельника. Каталог, фильтры и подборка для заказа напрямую у мастера.
+**Технологии:** HTML · CSS · JavaScript · Node.js
 
 <a href="https://klavinws-star.github.io/klavinws-star/veresnik/">
 <picture>
@@ -74,15 +85,17 @@ Node.js · MCP Apps · HTML / CSS / JS
 <a href="https://veresnik.netlify.app/"><picture><source media="(max-width: 1000px) and (prefers-color-scheme: light)" srcset="assets/veresnik-action-site-mobile-v12-light.svg"><source media="(max-width: 1000px)" srcset="assets/veresnik-action-site-mobile-v12.svg"><img src="assets/veresnik-action-site-identity.svg" width="30%" alt="Открыть сайт"></picture></a>&nbsp;<a href="https://klavinws-star.github.io/klavinws-star/veresnik/"><picture><source media="(max-width: 1000px) and (prefers-color-scheme: light)" srcset="assets/veresnik-action-demo-mobile-v12-light.svg"><source media="(max-width: 1000px)" srcset="assets/veresnik-action-demo-mobile-v12.svg"><img src="assets/veresnik-action-demo-identity.svg" width="30%" alt="Презентация"></picture></a>&nbsp;<a href="https://github.com/klavinws-star/veresnik"><picture><source media="(max-width: 1000px) and (prefers-color-scheme: light)" srcset="assets/veresnik-action-code-mobile-v12-light.svg"><source media="(max-width: 1000px)" srcset="assets/veresnik-action-code-mobile-v12.svg"><img src="assets/veresnik-action-code-identity.svg" width="30%" alt="Исходный код"></picture></a>
 </p>
 
-HTML · CSS · JavaScript · Node.js
-
 <a href="https://github.com/klavinws-star/veresnik/blob/main/docs/ARCHITECTURE.md">Архитектура</a> · <a href="https://github.com/klavinws-star/veresnik/blob/main/docs/TESTING.md">Тестирование</a>
 
 [Галерея интерфейсов и дизайн-система](https://github.com/klavinws-star/veresnik#02--интерфейс)
 
-### PANTELEEV.
+<a name="panteleev"></a>
 
-Личное портфолио: веб-проекты, двуязычные кейсы и интерактивные презентации.
+<h3><picture><source media="(max-width: 1000px)" srcset="assets/typography-v1/panteleev-mobile.svg"><img src="assets/typography-v1/panteleev.svg" width="100%" alt="PANTELEEV."></picture></h3>
+
+**Личное портфолио.** Веб-проекты, двуязычные кейсы и интерактивные презентации в едином авторском оформлении.
+
+**Технологии:** HTML · CSS · Vanilla JavaScript · Node.js · RU/EN
 
 <a href="https://vladpanteleev.ru/">
 <picture>
@@ -95,9 +108,9 @@ HTML · CSS · JavaScript · Node.js
 <a href="https://vladpanteleev.ru/"><picture><source media="(max-width: 1000px) and (prefers-color-scheme: light)" srcset="assets/portfolio-action-site-mobile-v12-light.svg"><source media="(max-width: 1000px)" srcset="assets/portfolio-action-site-mobile-v12.svg"><img src="assets/portfolio-action-site-identity.svg" width="30%" alt="Открыть сайт"></picture></a>&nbsp;<a href="https://klavinws-star.github.io/klavinws-star/panteleev/"><picture><source media="(max-width: 1000px) and (prefers-color-scheme: light)" srcset="assets/portfolio-action-demo-mobile-v12-light.svg"><source media="(max-width: 1000px)" srcset="assets/portfolio-action-demo-mobile-v12.svg"><img src="assets/portfolio-action-demo-identity.svg" width="30%" alt="Презентация"></picture></a>
 </p>
 
-HTML · CSS · Vanilla JavaScript · Node.js · RU/EN
+<a name="журнал-разработки"></a>
 
-## Журнал разработки
+<h2><picture><source media="(max-width: 1000px)" srcset="assets/typography-v1/journal-mobile.svg"><img src="assets/typography-v1/journal.svg" width="100%" alt="Журнал разработки"></picture></h2>
 
 <p align="center"><picture>
 <source media="(max-width: 1000px) and (prefers-color-scheme: light)" srcset="assets/dev-journal-mobile-light.svg">
@@ -107,7 +120,7 @@ HTML · CSS · Vanilla JavaScript · Node.js · RU/EN
 </picture></p>
 
 <details>
-<summary>Открыть историю обновлений и релизы</summary>
+<summary><strong>История изменений и релизы</strong></summary>
 
 <!-- DEV-JOURNAL:START -->
 
@@ -122,9 +135,11 @@ HTML · CSS · Vanilla JavaScript · Node.js · RU/EN
 
 </details>
 
-История основана на публичных Git-коммитах.
+Журнал формируется на основе публичных Git-коммитов и релизов.
 
-## Связаться со мной
+<a name="связаться-со-мной"></a>
+
+<h2><picture><source media="(max-width: 1000px)" srcset="assets/typography-v1/contact-mobile.svg"><img src="assets/typography-v1/contact.svg" width="100%" alt="Связаться со мной"></picture></h2>
 
 <picture><source media="(max-width: 1000px) and (prefers-color-scheme: light)" srcset="assets/contact-v9-light.svg"><source media="(max-width: 1000px)" srcset="assets/contact-v9.svg"><source media="(prefers-color-scheme: light)" srcset="assets/contact-card-light.svg"><img src="assets/contact-card.svg" width="100%" alt="Открыт к работе"></picture>
 
