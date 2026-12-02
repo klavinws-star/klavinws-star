@@ -8,7 +8,7 @@ async function get(path) {
   return res.json();
 }
 const rows=[];
-for(const [repo,name,filter] of [['AdShh','AdShh',''],['veresnik','Вересник',''],['klavinws-star','Профиль','&path=README.md']]){
+for(const [repo,name,filter] of [['AdShh','AdShh',''],['veresnik','Вересник',''],['klavinws-star','PANTELEEV.','&path=docs%2Fpanteleev']]){
   const [c]=await get(repo+'/commits?per_page=1'+filter);
   if(!c||!/^[a-f0-9]{40}$/.test(c.sha))throw Error('Missing commit '+repo);
   rows.push({name,kind:repo==='klavinws-star'?'Презентация':'Обновление',date:c.commit.committer.date.slice(0,10),detail:c.sha.slice(0,7),subject:c.commit.message.split('\n')[0],url:'https://github.com/'+owner+'/'+repo+'/commit/'+c.sha});
@@ -38,9 +38,7 @@ function mobileSvg(light){
 const start='<!-- DEV-JOURNAL:START -->',end='<!-- DEV-JOURNAL:END -->';
 const readme=await fs.readFile(file('README.md'),'utf8');
 if(readme.split(start).length!==2||readme.split(end).length!==2||readme.indexOf(start)>readme.indexOf(end))throw Error('Invalid markers');
-const labels={'030903b':'Галерея интерфейсов и дизайн-система','157e6dd':'Схемы аудиодвижка и руководство','c6e297b':'Мобильные карточки трёх проектов','0a1f7c9':'Навигация и описания проектов','v2.0.0-rc.1':'Предварительный релиз 2.0 RC 1'};
-const safe=s=>String(s).replace(/[\[\]\r\n\\]/g,' ').replace(/</g,'‹').replace(/>/g,'›');
-const table=rows.map(r=>'**'+r.name+'** · '+new Intl.DateTimeFormat('ru-RU',{day:'2-digit',month:'short',timeZone:'UTC'}).format(new Date(r.date+'T00:00:00Z'))+'<br>\n['+safe(labels[r.detail]||r.subject)+']('+r.url+')').join('\n\n');
+const table=['| Дата (UTC) | Проект | Событие |','|:--|:--|:--|',...rows.map(r=>'| '+r.date+' | '+r.name+' | ['+r.kind+' · '+r.detail+']('+r.url+') |')].join('\n');
 const next=readme.split(start)[0]+start+'\n\n'+table+'\n\n'+end+readme.split(end)[1];
 for(const [name,content] of [['assets/dev-journal-dark.svg',svg(false)],['assets/dev-journal-light.svg',svg(true)],['assets/dev-journal-mobile-dark.svg',mobileSvg(false)],['assets/dev-journal-mobile-light.svg',mobileSvg(true)],['README.md',next]])await fs.writeFile(file(name),content,'utf8');
 console.log(JSON.stringify(rows,null,2));
