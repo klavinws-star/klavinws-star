@@ -25,7 +25,7 @@
 <details>
 <summary>Опыт и инструменты</summary>
 
-<p align="center"><picture><source media="(max-width: 1000px)" srcset="assets/about-me.svg"><img src="assets/about-workshop-v25.svg" width="100%" alt="Подход к работе и технологии"></picture></p>
+<p align="center"><picture><source media="(max-width: 1000px) and (pointer: coarse)" srcset="assets/about-me.svg"><img src="assets/about-workshop-v25.svg" width="100%" alt="Подход к работе и технологии"></picture></p>
 
 Занимаюсь веб-разработкой, дизайном интерфейсов и автоматизацией. Создаю адаптивные сайты и прикладные приложения: от идеи и прототипа до тестирования и публикации.
 
