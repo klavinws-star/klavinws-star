@@ -34,17 +34,29 @@ Go · Win32 · Windows Core Audio
 
 [Архитектура](https://github.com/klavinws-star/AdShh/blob/main/docs/architecture/overview.md) · [Тесты](https://github.com/klavinws-star/AdShh/blob/main/RC1-ACCEPTANCE.md)
 
-### ChoiceForm · Архангел
+### Архангел
+
+**AI × Desktop** — система управления собственным Windows-компьютером через ChatGPT: приложение, MCP-плагин, сервер связи и веб-интерфейс.
+
+<a href="https://github.com/klavinws-star/arkhangel"><img src="assets/project-arkhangel-compact-v7.svg" width="100%" alt="Архангел — ChatGPT × PC control"></a>
+
+<p align="center">
+<a href="https://github.com/klavinws-star/arkhangel"><img src="assets/arkhangel-action-project.svg" width="32%" alt="Проект"></a>&nbsp;<a href="https://github.com/klavinws-star/arkhangel/blob/main/docs/ARCHITECTURE.md"><img src="assets/arkhangel-action-architecture.svg" width="32%" alt="Архитектура"></a>&nbsp;<a href="https://github.com/klavinws-star/arkhangel/blob/main/docs/ROADMAP.md"><img src="assets/arkhangel-action-roadmap.svg" width="32%" alt="Дорожная карта"></a>
+</p>
+
+Go · C# · Node.js · MCP · OAuth · Windows
+
+**Стадия разработки:** рабочий локальный прототип, облачная интеграция проходит QA. [Результаты проверок](https://github.com/klavinws-star/arkhangel/blob/main/docs/VERIFICATION.md).
+
+### ChoiceForm
 
 Интерактивные формы для ChatGPT и визуальный конструктор анкет. Выбор, комментарии и единая отправка.
 
-<a href="https://klavinws-star.github.io/ChoiceForm/"><img src="assets/project-choiceform-compact-v2.svg" width="49%" alt="ChoiceForm — Меньше текста. Больше выбора."></a> <a href="https://github.com/klavinws-star/arkhangel"><img src="assets/project-arkhangel-compact-v7.svg" width="49%" alt="Архангел — ChatGPT × PC control"></a>
+<a href="https://klavinws-star.github.io/ChoiceForm/"><img src="assets/project-choiceform-compact-v2.svg" width="49%" alt="ChoiceForm — Меньше текста. Больше выбора."></a>
 
 [Демонстрация](https://klavinws-star.github.io/ChoiceForm/) · [Конструктор](https://klavinws-star.github.io/ChoiceForm/builder.html) · [Исходный код](https://github.com/klavinws-star/ChoiceForm)
 
 Node.js · MCP Apps · HTML / CSS / JS
-
-**Архангел** — управление собственным ПК через ChatGPT. [Проект и этапы разработки](https://github.com/klavinws-star/arkhangel).
 
 
 ### Вересник
