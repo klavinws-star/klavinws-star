@@ -57,6 +57,17 @@ Go · Win32 · Windows Core Audio
 
 [Архитектура](https://github.com/klavinws-star/AdShh/blob/main/docs/architecture/overview.md) · [Тесты](https://github.com/klavinws-star/AdShh/blob/main/RC1-ACCEPTANCE.md)
 
+### ChoiceForm
+
+Интерактивные формы для ChatGPT и визуальный конструктор анкет. Выбор, комментарии и единая отправка.
+
+<a href="https://klavinws-star.github.io/ChoiceForm/"><img src="assets/project-choiceform.svg" width="640" alt="ChoiceForm — Меньше текста. Больше выбора."></a>
+
+[Демонстрация](https://klavinws-star.github.io/ChoiceForm/) · [Конструктор](https://klavinws-star.github.io/ChoiceForm/builder.html) · [Исходный код](https://github.com/klavinws-star/ChoiceForm)
+
+Node.js · MCP Apps · HTML / CSS / JS
+
+
 ### Вересник
 
 Сайт мастерской изделий из можжевельника. Каталог, фильтры и подборка для заказа напрямую у мастера.
