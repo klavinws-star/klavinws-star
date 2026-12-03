@@ -19,8 +19,6 @@
 
 <a name="adshh"></a>
 
-<h3><picture><source media="(max-width: 600px)" srcset="assets/headers-v2/adshh-mobile.webp"><img src="assets/headers-v2/adshh.webp" width="100%" alt="AdShh"></picture></h3>
-
 <a href="https://klavinws-star.github.io/AdShh/">
 <picture>
 <source media="(max-width: 1000px)" srcset="assets/project-adshh-mobile-v7.svg">
@@ -37,8 +35,6 @@
 
 <a name="архангел"></a>
 
-<h3><picture><source media="(max-width: 600px)" srcset="assets/headers-v2/arkhangel-mobile.webp"><img src="assets/headers-v2/arkhangel.webp" width="100%" alt="Архангел"></picture></h3>
-
 <a href="https://github.com/klavinws-star/arkhangel"><img src="assets/project-arkhangel-compact-v7.svg" width="100%" alt="Архангел — ChatGPT × PC control"></a>
 
 <p><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/project-layout-v2/arkhangel-mobile-light.svg"><source media="(max-width: 600px)" srcset="assets/project-layout-v2/arkhangel-mobile.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-layout-v2/arkhangel-light.svg"><img src="assets/project-layout-v2/arkhangel.svg" width="100%" alt="Управление ПК через ChatGPT: Windows-клиент, MCP, сервер связи и веб-интерфейс. Локальный прототип · облачная интеграция проходит QA"></picture><br>
@@ -50,8 +46,6 @@
 
 <a name="choiceform"></a>
 
-<h3><picture><source media="(max-width: 1000px)" srcset="assets/headers-v2/choiceform-mobile.svg"><img src="assets/headers-v2/choiceform.svg" width="100%" alt="ChoiceForm"></picture></h3>
-
 <a href="https://klavinws-star.github.io/ChoiceForm/"><img src="assets/project-choiceform-compact-v2.svg" width="100%" alt="ChoiceForm — Меньше текста. Больше выбора."></a>
 
 <p><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/project-layout-v2/choiceform-mobile-light.svg"><source media="(max-width: 600px)" srcset="assets/project-layout-v2/choiceform-mobile.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-layout-v2/choiceform-light.svg"><img src="assets/project-layout-v2/choiceform.svg" width="100%" alt="Интерактивные формы и визуальный конструктор анкет для ChatGPT."></picture><br>
@@ -62,8 +56,6 @@
 <p align="center"><img src="assets/headers-v2/divider.webp" width="100%" alt=""></p>
 
 <a name="вересник"></a>
-
-<h3><picture><source media="(max-width: 600px)" srcset="assets/headers-v2/veresnik-mobile.webp"><img src="assets/headers-v2/veresnik.webp" width="100%" alt="Вересник"></picture></h3>
 
 <a href="https://klavinws-star.github.io/klavinws-star/veresnik/">
 <picture>
@@ -81,8 +73,6 @@
 
 <a name="panteleev"></a>
 
-<h3><picture><source media="(max-width: 600px)" srcset="assets/headers-v2/panteleev-mobile.webp"><img src="assets/headers-v2/panteleev.webp" width="100%" alt="PANTELEEV."></picture></h3>
-
 <a href="https://vladpanteleev.ru/">
 <picture>
 <source media="(max-width: 1000px)" srcset="assets/project-panteleev-mobile-v7.svg">
@@ -98,8 +88,6 @@
 <p align="center"><img src="assets/headers-v2/divider.webp" width="100%" alt=""></p>
 
 <a name="alice-connect"></a>
-
-<h3><picture><source media="(max-width: 600px)" srcset="assets/headers-v2/alice-connect-mobile.webp"><img src="assets/headers-v2/alice-connect.webp" width="100%" alt="Alice Connect"></picture></h3>
 
 <a href="https://github.com/klavinws-star/alice-connect"><img src="https://raw.githubusercontent.com/klavinws-star/alice-connect/main/assets/banner.png" width="100%" alt="Alice Connect — звук там, где вы"></a>
 
