@@ -35,7 +35,7 @@
 </a>
 
 <p align="center">
-<a href="https://klavinws-star.github.io/AdShh/"><picture><source media="(max-width: 1000px) and (prefers-color-scheme: light)" srcset="assets/adshh-action-demo-mobile-v12-light.svg"><source media="(max-width: 1000px)" srcset="assets/adshh-action-demo-mobile-v12.svg"><img src="assets/headers-v2/demo.webp" width="30%" alt="Демонстрация"></picture></a>&nbsp;<a href="https://github.com/klavinws-star/AdShh"><picture><source media="(max-width: 1000px) and (prefers-color-scheme: light)" srcset="assets/adshh-action-code-mobile-v12-light.svg"><source media="(max-width: 1000px)" srcset="assets/adshh-action-code-mobile-v12.svg"><img src="assets/headers-v2/open-project.webp" width="30%" alt="Исходный код"></picture></a>&nbsp;<a href="https://github.com/klavinws-star/AdShh/releases/tag/v2.0.0-rc.1"><picture><source media="(max-width: 1000px) and (prefers-color-scheme: light)" srcset="assets/adshh-action-download-mobile-v12-light.svg"><source media="(max-width: 1000px)" srcset="assets/adshh-action-download-mobile-v12.svg"><img src="assets/headers-v2/download.webp" width="30%" alt="Скачать RC 1"></picture></a>
+<a href="https://klavinws-star.github.io/AdShh/"><picture><source media="(max-width: 1000px) and (prefers-color-scheme: light)" srcset="assets/headers-v2/demo-mobile.svg"><source media="(max-width: 1000px)" srcset="assets/headers-v2/demo-mobile.svg"><img src="assets/headers-v2/demo.webp" width="30%" alt="Демонстрация"></picture></a>&nbsp;<a href="https://github.com/klavinws-star/AdShh"><picture><source media="(max-width: 1000px) and (prefers-color-scheme: light)" srcset="assets/headers-v2/open-project-mobile.svg"><source media="(max-width: 1000px)" srcset="assets/headers-v2/open-project-mobile.svg"><img src="assets/headers-v2/open-project.webp" width="30%" alt="Исходный код"></picture></a>&nbsp;<a href="https://github.com/klavinws-star/AdShh/releases/tag/v2.0.0-rc.1"><picture><source media="(max-width: 1000px) and (prefers-color-scheme: light)" srcset="assets/headers-v2/download-mobile.svg"><source media="(max-width: 1000px)" srcset="assets/headers-v2/download-mobile.svg"><img src="assets/headers-v2/download.webp" width="30%" alt="Скачать RC 1"></picture></a>
 </p>
 
 [Архитектура](https://github.com/klavinws-star/AdShh/blob/main/docs/architecture/overview.md) · [Тесты](https://github.com/klavinws-star/AdShh/blob/main/RC1-ACCEPTANCE.md)
@@ -53,7 +53,7 @@
 <a href="https://github.com/klavinws-star/arkhangel"><img src="assets/project-arkhangel-compact-v7.svg" width="100%" alt="Архангел — ChatGPT × PC control"></a>
 
 <p align="center">
-<a href="https://github.com/klavinws-star/arkhangel"><img src="assets/arkhangel-action-project.svg" width="32%" alt="Проект"></a>&nbsp;<a href="https://github.com/klavinws-star/arkhangel/blob/main/docs/ARCHITECTURE.md"><img src="assets/arkhangel-action-architecture.svg" width="32%" alt="Архитектура"></a>&nbsp;<a href="https://github.com/klavinws-star/arkhangel/blob/main/docs/ROADMAP.md"><img src="assets/arkhangel-action-roadmap.svg" width="32%" alt="Дорожная карта"></a>
+<a href="https://github.com/klavinws-star/arkhangel"><picture><source media="(max-width: 600px)" srcset="assets/headers-v2/arkhangel-project-mobile.svg"><img src="assets/arkhangel-action-project.svg" width="32%" alt="Проект"></picture></a>&nbsp;<a href="https://github.com/klavinws-star/arkhangel/blob/main/docs/ARCHITECTURE.md"><picture><source media="(max-width: 600px)" srcset="assets/headers-v2/arkhangel-architecture-mobile.svg"><img src="assets/arkhangel-action-architecture.svg" width="32%" alt="Архитектура"></picture></a>&nbsp;<a href="https://github.com/klavinws-star/arkhangel/blob/main/docs/ROADMAP.md"><picture><source media="(max-width: 600px)" srcset="assets/headers-v2/arkhangel-roadmap-mobile.svg"><img src="assets/arkhangel-action-roadmap.svg" width="32%" alt="Дорожная карта"></picture></a>
 </p>
 
 **Состояние:** рабочий локальный прототип; облачная интеграция проходит QA. [Результаты проверок](https://github.com/klavinws-star/arkhangel/blob/main/docs/VERIFICATION.md).
@@ -62,13 +62,13 @@
 
 <a name="choiceform"></a>
 
-<h3><picture><source media="(max-width: 1000px)" srcset="assets/typography-v1/choiceform-mobile.svg"><img src="assets/typography-v1/choiceform.svg" width="100%" alt="ChoiceForm"></picture></h3>
+<h3><picture><source media="(max-width: 1000px)" srcset="assets/headers-v2/choiceform-mobile.svg"><img src="assets/headers-v2/choiceform.svg" width="100%" alt="ChoiceForm"></picture></h3>
 
 **Интерактивные формы для ChatGPT.** Выбор вариантов, комментарии и единая отправка ответов. В комплекте — визуальный конструктор анкет.
 
 **Технологии:** Node.js · MCP Apps · HTML / CSS / JavaScript
 
-<a href="https://klavinws-star.github.io/ChoiceForm/"><img src="assets/project-choiceform-compact-v2.svg" width="49%" alt="ChoiceForm — Меньше текста. Больше выбора."></a>
+<a href="https://klavinws-star.github.io/ChoiceForm/"><img src="assets/project-choiceform-compact-v2.svg" width="100%" alt="ChoiceForm — Меньше текста. Больше выбора."></a>
 
 **Смотреть:** [Демонстрация](https://klavinws-star.github.io/ChoiceForm/) · [Конструктор](https://klavinws-star.github.io/ChoiceForm/builder.html) · [Исходный код](https://github.com/klavinws-star/ChoiceForm)
 
@@ -129,10 +129,10 @@
 <a href="https://github.com/klavinws-star/alice-connect"><img src="https://raw.githubusercontent.com/klavinws-star/alice-connect/main/assets/banner.png" width="100%" alt="Alice Connect — звук там, где вы"></a>
 
 <p align="center">
-<a href="https://github.com/klavinws-star/alice-connect"><img src="assets/headers-v2/open-project.webp" width="30%" alt="Открыть проект"></a>&nbsp;<a href="https://github.com/klavinws-star/alice-connect/releases"><img src="assets/headers-v2/download.webp" width="30%" alt="Скачать"></a>&nbsp;<a href="https://github.com/klavinws-star/alice-connect/blob/main/docs/images/demo.gif"><img src="assets/headers-v2/demo.webp" width="30%" alt="Демонстрация"></a>
+<a href="https://github.com/klavinws-star/alice-connect"><picture><source media="(max-width: 600px)" srcset="assets/headers-v2/open-project-mobile.svg"><img src="assets/headers-v2/open-project.webp" width="30%" alt="Открыть проект"></picture></a>&nbsp;<a href="https://github.com/klavinws-star/alice-connect/releases"><picture><source media="(max-width: 600px)" srcset="assets/headers-v2/download-mobile.svg"><img src="assets/headers-v2/download.webp" width="30%" alt="Скачать"></picture></a>&nbsp;<a href="https://github.com/klavinws-star/alice-connect/blob/main/docs/images/demo.gif"><picture><source media="(max-width: 600px)" srcset="assets/headers-v2/demo-mobile.svg"><img src="assets/headers-v2/demo.webp" width="30%" alt="Демонстрация"></picture></a>
 </p>
 
-<a href="https://github.com/klavinws-star/alice-connect#интерфейс"><img src="assets/headers-v2/details.webp" width="25%" alt="Подробнее об интерфейсе"></a>
+<p align="center"><a href="https://github.com/klavinws-star/alice-connect#интерфейс"><picture><source media="(max-width: 600px)" srcset="assets/headers-v2/details-mobile.svg"><img src="assets/headers-v2/details.webp" width="30%" alt="Подробнее об интерфейсе"></picture></a></p>
 
 <a name="журнал-разработки"></a>
 
