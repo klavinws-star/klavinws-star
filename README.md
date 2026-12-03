@@ -15,15 +15,17 @@
 
 <a name="избранные-проекты"></a>
 
-<h2><picture><source media="(max-width: 1000px)" srcset="assets/typography-v1/projects-mobile.svg"><img src="assets/typography-v1/projects.svg" width="100%" alt="Избранные проекты"></picture></h2>
+<h2><picture><source media="(max-width: 600px)" srcset="assets/headers-v2/projects-mobile.webp"><img src="assets/headers-v2/projects.webp" width="100%" alt="Избранные проекты"></picture></h2>
 
 <a name="adshh"></a>
 
-<h3><picture><source media="(max-width: 1000px)" srcset="assets/typography-v1/adshh-mobile.svg"><img src="assets/typography-v1/adshh.svg" width="100%" alt="AdShh"></picture></h3>
+<h3><picture><source media="(max-width: 600px)" srcset="assets/headers-v2/adshh-mobile.webp"><img src="assets/headers-v2/adshh.webp" width="100%" alt="AdShh"></picture></h3>
 
 **Аудиоассистент для Windows.** Заглушает рекламные паузы и возвращает звук, когда музыка продолжается. Доступен предварительный релиз RC 1.
 
-**Технологии:** Go · Win32 · Windows Core Audio
+**Технологии:**
+
+<img src="assets/headers-v2/go.webp" height="32" alt="Go">&nbsp;<img src="assets/headers-v2/win32.webp" height="32" alt="Win32">&nbsp;<img src="assets/headers-v2/core-audio.webp" height="32" alt="Windows Core Audio">
 
 <a href="https://klavinws-star.github.io/AdShh/">
 <picture>
@@ -33,14 +35,16 @@
 </a>
 
 <p align="center">
-<a href="https://klavinws-star.github.io/AdShh/"><picture><source media="(max-width: 1000px) and (prefers-color-scheme: light)" srcset="assets/adshh-action-demo-mobile-v12-light.svg"><source media="(max-width: 1000px)" srcset="assets/adshh-action-demo-mobile-v12.svg"><img src="assets/adshh-action-demo-compact-v2.svg" width="30%" alt="Демонстрация"></picture></a>&nbsp;<a href="https://github.com/klavinws-star/AdShh"><picture><source media="(max-width: 1000px) and (prefers-color-scheme: light)" srcset="assets/adshh-action-code-mobile-v12-light.svg"><source media="(max-width: 1000px)" srcset="assets/adshh-action-code-mobile-v12.svg"><img src="assets/adshh-action-code-compact-v2.svg" width="30%" alt="Исходный код"></picture></a>&nbsp;<a href="https://github.com/klavinws-star/AdShh/releases/tag/v2.0.0-rc.1"><picture><source media="(max-width: 1000px) and (prefers-color-scheme: light)" srcset="assets/adshh-action-download-mobile-v12-light.svg"><source media="(max-width: 1000px)" srcset="assets/adshh-action-download-mobile-v12.svg"><img src="assets/adshh-action-download-compact-v2.svg" width="30%" alt="Скачать RC 1"></picture></a>
+<a href="https://klavinws-star.github.io/AdShh/"><picture><source media="(max-width: 1000px) and (prefers-color-scheme: light)" srcset="assets/adshh-action-demo-mobile-v12-light.svg"><source media="(max-width: 1000px)" srcset="assets/adshh-action-demo-mobile-v12.svg"><img src="assets/headers-v2/demo.webp" width="30%" alt="Демонстрация"></picture></a>&nbsp;<a href="https://github.com/klavinws-star/AdShh"><picture><source media="(max-width: 1000px) and (prefers-color-scheme: light)" srcset="assets/adshh-action-code-mobile-v12-light.svg"><source media="(max-width: 1000px)" srcset="assets/adshh-action-code-mobile-v12.svg"><img src="assets/headers-v2/open-project.webp" width="30%" alt="Исходный код"></picture></a>&nbsp;<a href="https://github.com/klavinws-star/AdShh/releases/tag/v2.0.0-rc.1"><picture><source media="(max-width: 1000px) and (prefers-color-scheme: light)" srcset="assets/adshh-action-download-mobile-v12-light.svg"><source media="(max-width: 1000px)" srcset="assets/adshh-action-download-mobile-v12.svg"><img src="assets/headers-v2/download.webp" width="30%" alt="Скачать RC 1"></picture></a>
 </p>
 
 [Архитектура](https://github.com/klavinws-star/AdShh/blob/main/docs/architecture/overview.md) · [Тесты](https://github.com/klavinws-star/AdShh/blob/main/RC1-ACCEPTANCE.md)
 
+<p align="center"><img src="assets/headers-v2/divider.webp" width="100%" alt=""></p>
+
 <a name="архангел"></a>
 
-<h3><picture><source media="(max-width: 1000px)" srcset="assets/typography-v1/arkhangel-mobile.svg"><img src="assets/typography-v1/arkhangel.svg" width="100%" alt="Архангел"></picture></h3>
+<h3><picture><source media="(max-width: 600px)" srcset="assets/headers-v2/arkhangel-mobile.webp"><img src="assets/headers-v2/arkhangel.webp" width="100%" alt="Архангел"></picture></h3>
 
 **Управление собственным ПК через ChatGPT.** Windows-приложение, MCP-плагин, сервер связи и веб-интерфейс объединены в одну систему.
 
@@ -54,6 +58,8 @@
 
 **Состояние:** рабочий локальный прототип; облачная интеграция проходит QA. [Результаты проверок](https://github.com/klavinws-star/arkhangel/blob/main/docs/VERIFICATION.md).
 
+<p align="center"><img src="assets/headers-v2/divider.webp" width="100%" alt=""></p>
+
 <a name="choiceform"></a>
 
 <h3><picture><source media="(max-width: 1000px)" srcset="assets/typography-v1/choiceform-mobile.svg"><img src="assets/typography-v1/choiceform.svg" width="100%" alt="ChoiceForm"></picture></h3>
@@ -66,9 +72,11 @@
 
 **Смотреть:** [Демонстрация](https://klavinws-star.github.io/ChoiceForm/) · [Конструктор](https://klavinws-star.github.io/ChoiceForm/builder.html) · [Исходный код](https://github.com/klavinws-star/ChoiceForm)
 
+<p align="center"><img src="assets/headers-v2/divider.webp" width="100%" alt=""></p>
+
 <a name="вересник"></a>
 
-<h3><picture><source media="(max-width: 1000px)" srcset="assets/typography-v1/veresnik-mobile.svg"><img src="assets/typography-v1/veresnik.svg" width="100%" alt="Вересник"></picture></h3>
+<h3><picture><source media="(max-width: 600px)" srcset="assets/headers-v2/veresnik-mobile.webp"><img src="assets/headers-v2/veresnik.webp" width="100%" alt="Вересник"></picture></h3>
 
 **Сайт ремесленной мастерской.** Каталог изделий из можжевельника, фильтры и подборка для заказа напрямую у мастера.
 
@@ -89,9 +97,11 @@
 
 [Галерея интерфейсов и дизайн-система](https://github.com/klavinws-star/veresnik#02--интерфейс)
 
+<p align="center"><img src="assets/headers-v2/divider.webp" width="100%" alt=""></p>
+
 <a name="panteleev"></a>
 
-<h3><picture><source media="(max-width: 1000px)" srcset="assets/typography-v1/panteleev-mobile.svg"><img src="assets/typography-v1/panteleev.svg" width="100%" alt="PANTELEEV."></picture></h3>
+<h3><picture><source media="(max-width: 600px)" srcset="assets/headers-v2/panteleev-mobile.webp"><img src="assets/headers-v2/panteleev.webp" width="100%" alt="PANTELEEV."></picture></h3>
 
 **Личное портфолио.** Веб-проекты, двуязычные кейсы и интерактивные презентации в едином авторском оформлении.
 
@@ -107,6 +117,22 @@
 <p align="center">
 <a href="https://vladpanteleev.ru/"><picture><source media="(max-width: 1000px) and (prefers-color-scheme: light)" srcset="assets/portfolio-action-site-mobile-v12-light.svg"><source media="(max-width: 1000px)" srcset="assets/portfolio-action-site-mobile-v12.svg"><img src="assets/portfolio-action-site-identity.svg" width="30%" alt="Открыть сайт"></picture></a>&nbsp;<a href="https://klavinws-star.github.io/klavinws-star/panteleev/"><picture><source media="(max-width: 1000px) and (prefers-color-scheme: light)" srcset="assets/portfolio-action-demo-mobile-v12-light.svg"><source media="(max-width: 1000px)" srcset="assets/portfolio-action-demo-mobile-v12.svg"><img src="assets/portfolio-action-demo-identity.svg" width="30%" alt="Презентация"></picture></a>
 </p>
+
+<p align="center"><img src="assets/headers-v2/divider.webp" width="100%" alt=""></p>
+
+<a name="alice-connect"></a>
+
+<h3><picture><source media="(max-width: 600px)" srcset="assets/headers-v2/alice-connect-mobile.webp"><img src="assets/headers-v2/alice-connect.webp" width="100%" alt="Alice Connect"></picture></h3>
+
+**Управление Bluetooth-аудио в Windows.** Подключение умной колонки и других аудиоустройств, управление громкостью, медиаплеер и компактный режим.
+
+<a href="https://github.com/klavinws-star/alice-connect"><img src="https://raw.githubusercontent.com/klavinws-star/alice-connect/main/assets/banner.png" width="100%" alt="Alice Connect — звук там, где вы"></a>
+
+<p align="center">
+<a href="https://github.com/klavinws-star/alice-connect"><img src="assets/headers-v2/open-project.webp" width="30%" alt="Открыть проект"></a>&nbsp;<a href="https://github.com/klavinws-star/alice-connect/releases"><img src="assets/headers-v2/download.webp" width="30%" alt="Скачать"></a>&nbsp;<a href="https://github.com/klavinws-star/alice-connect/blob/main/docs/images/demo.gif"><img src="assets/headers-v2/demo.webp" width="30%" alt="Демонстрация"></a>
+</p>
+
+<a href="https://github.com/klavinws-star/alice-connect#интерфейс"><img src="assets/headers-v2/details.webp" width="25%" alt="Подробнее об интерфейсе"></a>
 
 <a name="журнал-разработки"></a>
 
