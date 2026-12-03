@@ -21,11 +21,9 @@
 
 <h3><picture><source media="(max-width: 600px)" srcset="assets/headers-v2/adshh-mobile.webp"><img src="assets/headers-v2/adshh.webp" width="100%" alt="AdShh"></picture></h3>
 
-**Аудиоассистент для Windows.** Заглушает рекламные паузы и возвращает звук, когда музыка продолжается. Доступен предварительный релиз RC 1.
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/project-copy-v1/adshh-mobile-light.svg"><source media="(max-width: 600px)" srcset="assets/project-copy-v1/adshh-mobile.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-copy-v1/adshh-light.svg"><img src="assets/project-copy-v1/adshh.svg" width="100%" alt="Аудиоассистент для Windows. Приглушает рекламу и возвращает звук с продолжением музыки. Доступен RC 1."></picture>
 
-**Технологии:**
-
-<img src="assets/headers-v2/go.webp" height="32" alt="Go">&nbsp;<img src="assets/headers-v2/win32.webp" height="32" alt="Win32">&nbsp;<img src="assets/headers-v2/core-audio.webp" height="32" alt="Windows Core Audio">
+<img src="assets/project-copy-v1/tech-go.svg" height="24" alt="Go"> <img src="assets/project-copy-v1/tech-win32.svg" height="24" alt="Win32"> <img src="assets/project-copy-v1/tech-core-audio.svg" height="24" alt="Windows Core Audio">
 
 <a href="https://klavinws-star.github.io/AdShh/">
 <picture>
@@ -46,9 +44,9 @@
 
 <h3><picture><source media="(max-width: 600px)" srcset="assets/headers-v2/arkhangel-mobile.webp"><img src="assets/headers-v2/arkhangel.webp" width="100%" alt="Архангел"></picture></h3>
 
-**Управление собственным ПК через ChatGPT.** Windows-приложение, MCP-плагин, сервер связи и веб-интерфейс объединены в одну систему.
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/project-copy-v1/arkhangel-mobile-light.svg"><source media="(max-width: 600px)" srcset="assets/project-copy-v1/arkhangel-mobile.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-copy-v1/arkhangel-light.svg"><img src="assets/project-copy-v1/arkhangel.svg" width="100%" alt="Управление ПК через ChatGPT. Windows-приложение, MCP-плагин, сервер связи и веб-интерфейс в одной системе."></picture>
 
-**Технологии:** Go · C# · Node.js · MCP · OAuth · Windows
+<img src="assets/project-copy-v1/tech-go.svg" height="24" alt="Go"> <img src="assets/project-copy-v1/tech-csharp.svg" height="24" alt="C#"> <img src="assets/project-copy-v1/tech-nodejs.svg" height="24" alt="Node.js"> <img src="assets/project-copy-v1/tech-mcp.svg" height="24" alt="MCP"> <img src="assets/project-copy-v1/tech-oauth.svg" height="24" alt="OAuth"> <img src="assets/project-copy-v1/tech-windows.svg" height="24" alt="Windows">
 
 <a href="https://github.com/klavinws-star/arkhangel"><img src="assets/project-arkhangel-compact-v7.svg" width="100%" alt="Архангел — ChatGPT × PC control"></a>
 
@@ -64,9 +62,9 @@
 
 <h3><picture><source media="(max-width: 1000px)" srcset="assets/headers-v2/choiceform-mobile.svg"><img src="assets/headers-v2/choiceform.svg" width="100%" alt="ChoiceForm"></picture></h3>
 
-**Интерактивные формы для ChatGPT.** Выбор вариантов, комментарии и единая отправка ответов. В комплекте — визуальный конструктор анкет.
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/project-copy-v1/choiceform-mobile-light.svg"><source media="(max-width: 600px)" srcset="assets/project-copy-v1/choiceform-mobile.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-copy-v1/choiceform-light.svg"><img src="assets/project-copy-v1/choiceform.svg" width="100%" alt="Интерактивные формы для ChatGPT. Выбор вариантов, комментарии, единая отправка ответов и конструктор анкет."></picture>
 
-**Технологии:** Node.js · MCP Apps · HTML / CSS / JavaScript
+<img src="assets/project-copy-v1/tech-nodejs.svg" height="24" alt="Node.js"> <img src="assets/project-copy-v1/tech-mcp-apps.svg" height="24" alt="MCP Apps"> <img src="assets/project-copy-v1/tech-html.svg" height="24" alt="HTML"> <img src="assets/project-copy-v1/tech-css.svg" height="24" alt="CSS"> <img src="assets/project-copy-v1/tech-javascript.svg" height="24" alt="JavaScript">
 
 <a href="https://klavinws-star.github.io/ChoiceForm/"><img src="assets/project-choiceform-compact-v2.svg" width="100%" alt="ChoiceForm — Меньше текста. Больше выбора."></a>
 
@@ -78,9 +76,9 @@
 
 <h3><picture><source media="(max-width: 600px)" srcset="assets/headers-v2/veresnik-mobile.webp"><img src="assets/headers-v2/veresnik.webp" width="100%" alt="Вересник"></picture></h3>
 
-**Сайт ремесленной мастерской.** Каталог изделий из можжевельника, фильтры и подборка для заказа напрямую у мастера.
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/project-copy-v1/veresnik-mobile-light.svg"><source media="(max-width: 600px)" srcset="assets/project-copy-v1/veresnik-mobile.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-copy-v1/veresnik-light.svg"><img src="assets/project-copy-v1/veresnik.svg" width="100%" alt="Сайт ремесленной мастерской. Каталог изделий из можжевельника с фильтрами и подборкой для заказа у мастера."></picture>
 
-**Технологии:** HTML · CSS · JavaScript · Node.js
+<img src="assets/project-copy-v1/tech-html.svg" height="24" alt="HTML"> <img src="assets/project-copy-v1/tech-css.svg" height="24" alt="CSS"> <img src="assets/project-copy-v1/tech-javascript.svg" height="24" alt="JavaScript"> <img src="assets/project-copy-v1/tech-nodejs.svg" height="24" alt="Node.js">
 
 <a href="https://klavinws-star.github.io/klavinws-star/veresnik/">
 <picture>
@@ -103,9 +101,9 @@
 
 <h3><picture><source media="(max-width: 600px)" srcset="assets/headers-v2/panteleev-mobile.webp"><img src="assets/headers-v2/panteleev.webp" width="100%" alt="PANTELEEV."></picture></h3>
 
-**Личное портфолио.** Веб-проекты, двуязычные кейсы и интерактивные презентации в едином авторском оформлении.
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/project-copy-v1/panteleev-mobile-light.svg"><source media="(max-width: 600px)" srcset="assets/project-copy-v1/panteleev-mobile.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-copy-v1/panteleev-light.svg"><img src="assets/project-copy-v1/panteleev.svg" width="100%" alt="Личное портфолио. Веб-проекты, двуязычные кейсы и интерактивные презентации."></picture>
 
-**Технологии:** HTML · CSS · Vanilla JavaScript · Node.js · RU/EN
+<img src="assets/project-copy-v1/tech-html.svg" height="24" alt="HTML"> <img src="assets/project-copy-v1/tech-css.svg" height="24" alt="CSS"> <img src="assets/project-copy-v1/tech-vanilla-js.svg" height="24" alt="Vanilla JavaScript"> <img src="assets/project-copy-v1/tech-nodejs.svg" height="24" alt="Node.js"> <img src="assets/project-copy-v1/tech-ru-en.svg" height="24" alt="RU/EN">
 
 <a href="https://vladpanteleev.ru/">
 <picture>
@@ -124,7 +122,9 @@
 
 <h3><picture><source media="(max-width: 600px)" srcset="assets/headers-v2/alice-connect-mobile.webp"><img src="assets/headers-v2/alice-connect.webp" width="100%" alt="Alice Connect"></picture></h3>
 
-**Управление Bluetooth-аудио в Windows.** Подключение умной колонки и других аудиоустройств, управление громкостью, медиаплеер и компактный режим.
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/project-copy-v1/alice-connect-mobile-light.svg"><source media="(max-width: 600px)" srcset="assets/project-copy-v1/alice-connect-mobile.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-copy-v1/alice-connect-light.svg"><img src="assets/project-copy-v1/alice-connect.svg" width="100%" alt="Bluetooth-аудио для Windows. Подключение колонок, управление громкостью, медиаплеер и компактный режим."></picture>
+
+<img src="assets/project-copy-v1/tech-dotnet.svg" height="24" alt=".NET Framework 4.8"> <img src="assets/project-copy-v1/tech-bluetooth.svg" height="24" alt="Bluetooth"> <img src="assets/project-copy-v1/tech-core-audio-short.svg" height="24" alt="Core Audio"> <img src="assets/project-copy-v1/tech-windows.svg" height="24" alt="Windows">
 
 <a href="https://github.com/klavinws-star/alice-connect"><img src="https://raw.githubusercontent.com/klavinws-star/alice-connect/main/assets/banner.png" width="100%" alt="Alice Connect — звук там, где вы"></a>
 
