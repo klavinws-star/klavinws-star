@@ -9,7 +9,7 @@
 
 </div>
 
-<p align="center"><a href="https://raw.githubusercontent.com/klavinws-star/klavinws-star/main/assets/about-workshop-v25.svg"><picture><source media="(max-width: 600px)" srcset="assets/phone-layout/about.svg"><source media="(max-width: 1000px) and (pointer: coarse)" srcset="assets/about-me.svg"><img src="assets/about-workshop-v25.svg" width="100%" alt="Подход к работе и технологии"></picture></a></p>
+<p align="center"><a href="https://raw.githubusercontent.com/klavinws-star/klavinws-star/main/assets/about-workshop-v25.svg"><img src="assets/about-workshop-v25.svg" width="100%" alt="Подход к работе и технологии"></a></p>
 
 <a name="избранные-проекты"></a>
 
