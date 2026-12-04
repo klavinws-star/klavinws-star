@@ -15,6 +15,8 @@
 
 [Портфолио](https://vladpanteleev.ru/) · [Telegram](https://t.me/youroutsider) · [Избранные проекты](#избранные-проекты)
 
+<p align="center"><picture><source media="(max-width: 1000px) and (pointer: coarse)" srcset="assets/about-me.svg"><img src="assets/about-workshop-v25.svg" width="100%" alt="Подход к работе и технологии"></picture></p>
+
 ## Избранные проекты
 
 ### AdShh
