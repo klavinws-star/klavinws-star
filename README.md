@@ -62,4 +62,4 @@
 
 <a name="alice-connect"></a>
 
-<a href="https://github.com/klavinws-star/alice-connect"><img src="https://raw.githubusercontent.com/klavinws-star/alice-connect/main/assets/banner.png" width="100%" alt="Alice Connect — звук там, где вы"></a>
+<a href="https://github.com/klavinws-star/alice-connect"><img src="https://raw.githubusercontent.com/klavinws-star/alice-connect/main/src/assets/banner.png" width="100%" alt="Alice Connect — звук там, где вы"></a>
