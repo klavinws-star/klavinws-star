@@ -9,7 +9,7 @@
 
 </div>
 
-<p align="center"><picture><source media="(max-width: 1000px) and (pointer: coarse)" srcset="assets/about-me.svg"><img src="assets/about-workshop-v25.svg" width="100%" alt="Подход к работе и технологии"></picture></p>
+<p align="center"><a href="https://raw.githubusercontent.com/klavinws-star/klavinws-star/main/assets/about-workshop-v25.svg"><picture><source media="(max-width: 600px)" srcset="assets/phone-layout/about.svg"><source media="(max-width: 1000px) and (pointer: coarse)" srcset="assets/about-me.svg"><img src="assets/about-workshop-v25.svg" width="100%" alt="Подход к работе и технологии"></picture></a></p>
 
 <a name="избранные-проекты"></a>
 
@@ -24,15 +24,15 @@
 </picture>
 </a>
 
-<p align="center"><a href="https://github.com/klavinws-star/AdShh/releases/latest"><img src="assets/showcase-buttons/adshh-0.png" height="46" alt="Скачать"></a> <a href="https://klavinws-star.github.io/AdShh/"><img src="assets/showcase-buttons/adshh-1.png" height="46" alt="Демо"></a> <a href="https://github.com/klavinws-star/AdShh"><img src="assets/showcase-buttons/adshh-2.png" height="46" alt="Код"></a></p>
+<p align="center"><a href="https://github.com/klavinws-star/AdShh/releases/latest"><picture><source media="(max-width: 600px)" srcset="assets/phone-layout/adshh-0.svg"><img src="assets/showcase-buttons/adshh-0.png" height="46" alt="Скачать"></picture></a> <a href="https://klavinws-star.github.io/AdShh/"><picture><source media="(max-width: 600px)" srcset="assets/phone-layout/adshh-1.svg"><img src="assets/showcase-buttons/adshh-1.png" height="46" alt="Демо"></picture></a> <a href="https://github.com/klavinws-star/AdShh"><picture><source media="(max-width: 600px)" srcset="assets/phone-layout/adshh-2.svg"><img src="assets/showcase-buttons/adshh-2.png" height="46" alt="Код"></picture></a></p>
 
 <p align="center"><img src="assets/headers-v2/divider.webp" width="100%" alt=""></p>
 
 <a name="архангел"></a>
 
-<a href="https://github.com/klavinws-star/arkhangel"><img src="assets/project-arkhangel-compact-v7.svg" width="100%" alt="Архангел — ChatGPT × PC control"></a>
+<a href="https://github.com/klavinws-star/arkhangel"><picture><source media="(max-width: 600px)" srcset="assets/phone-layout/arkhangel.svg"><img src="assets/project-arkhangel-compact-v7.svg" width="100%" alt="Архангел — ChatGPT × PC control"></picture></a>
 
-<p align="center"><a href="https://github.com/klavinws-star/arkhangel"><img src="assets/showcase-buttons/arkhangel-0.png" height="46" alt="Проект"></a> <a href="https://github.com/klavinws-star/arkhangel/blob/main/docs/ARCHITECTURE.md"><img src="assets/showcase-buttons/arkhangel-1.png" height="46" alt="Архитектура"></a></p>
+<p align="center"><a href="https://github.com/klavinws-star/arkhangel"><picture><source media="(max-width: 600px)" srcset="assets/phone-layout/arkhangel-0.svg"><img src="assets/showcase-buttons/arkhangel-0.png" height="46" alt="Проект"></picture></a> <a href="https://github.com/klavinws-star/arkhangel/blob/main/docs/ARCHITECTURE.md"><picture><source media="(max-width: 600px)" srcset="assets/phone-layout/arkhangel-1.svg"><img src="assets/showcase-buttons/arkhangel-1.png" height="46" alt="Архитектура"></picture></a></p>
 
 <p align="center"><img src="assets/headers-v2/divider.webp" width="100%" alt=""></p>
 
@@ -40,7 +40,7 @@
 
 <a href="https://klavinws-star.github.io/ChoiceForm/"><img src="assets/project-choiceform-compact-v2.svg" width="400" alt="ChoiceForm — Меньше текста. Больше выбора."></a>
 
-<p align="left"><a href="https://klavinws-star.github.io/ChoiceForm/"><img src="assets/showcase-buttons/choiceform-0.svg" height="40" alt="Демо"></a> <a href="https://klavinws-star.github.io/ChoiceForm/builder.html"><img src="assets/showcase-buttons/choiceform-1.svg" height="40" alt="Конструктор"></a> <a href="https://github.com/klavinws-star/ChoiceForm"><img src="assets/showcase-buttons/choiceform-2.svg" height="40" alt="Код"></a></p>
+<p align="left"><a href="https://klavinws-star.github.io/ChoiceForm/"><picture><source media="(max-width: 600px)" srcset="assets/phone-layout/choiceform-0.svg"><img src="assets/showcase-buttons/choiceform-0.svg" height="40" alt="Демо"></picture></a> <a href="https://klavinws-star.github.io/ChoiceForm/builder.html"><picture><source media="(max-width: 600px)" srcset="assets/phone-layout/choiceform-1.svg"><img src="assets/showcase-buttons/choiceform-1.svg" height="40" alt="Конструктор"></picture></a> <a href="https://github.com/klavinws-star/ChoiceForm"><picture><source media="(max-width: 600px)" srcset="assets/phone-layout/choiceform-2.svg"><img src="assets/showcase-buttons/choiceform-2.svg" height="40" alt="Код"></picture></a></p>
 
 <p align="center"><img src="assets/headers-v2/divider.webp" width="100%" alt=""></p>
 
@@ -53,7 +53,7 @@
 </picture>
 </a>
 
-<p align="center"><a href="https://veresnik.netlify.app/"><img src="assets/showcase-buttons/veresnik-0.png" height="46" alt="Каталог"></a> <a href="https://klavinws-star.github.io/klavinws-star/veresnik/"><img src="assets/showcase-buttons/veresnik-1.png" height="46" alt="Презентация"></a> <a href="https://github.com/klavinws-star/veresnik"><img src="assets/showcase-buttons/veresnik-2.png" height="46" alt="Код"></a></p>
+<p align="center"><a href="https://veresnik.netlify.app/"><picture><source media="(max-width: 600px)" srcset="assets/phone-layout/veresnik-0.svg"><img src="assets/showcase-buttons/veresnik-0.png" height="46" alt="Каталог"></picture></a> <a href="https://klavinws-star.github.io/klavinws-star/veresnik/"><picture><source media="(max-width: 600px)" srcset="assets/phone-layout/veresnik-1.svg"><img src="assets/showcase-buttons/veresnik-1.png" height="46" alt="Презентация"></picture></a> <a href="https://github.com/klavinws-star/veresnik"><picture><source media="(max-width: 600px)" srcset="assets/phone-layout/veresnik-2.svg"><img src="assets/showcase-buttons/veresnik-2.png" height="46" alt="Код"></picture></a></p>
 
 <p align="center"><img src="assets/headers-v2/divider.webp" width="100%" alt=""></p>
 
@@ -66,12 +66,12 @@
 </picture>
 </a>
 
-<p align="center"><a href="https://vladpanteleev.ru/"><img src="assets/showcase-buttons/portfolio-0.png" height="46" alt="Сайт"></a> <a href="https://klavinws-star.github.io/klavinws-star/panteleev/"><img src="assets/showcase-buttons/portfolio-1.png" height="46" alt="Презентация"></a></p>
+<p align="center"><a href="https://vladpanteleev.ru/"><picture><source media="(max-width: 600px)" srcset="assets/phone-layout/portfolio-0.svg"><img src="assets/showcase-buttons/portfolio-0.png" height="46" alt="Сайт"></picture></a> <a href="https://klavinws-star.github.io/klavinws-star/panteleev/"><picture><source media="(max-width: 600px)" srcset="assets/phone-layout/portfolio-1.svg"><img src="assets/showcase-buttons/portfolio-1.png" height="46" alt="Презентация"></picture></a></p>
 
 <p align="center"><img src="assets/headers-v2/divider.webp" width="100%" alt=""></p>
 
 <a name="alice-connect"></a>
 
-<a href="https://github.com/klavinws-star/alice-connect"><img src="https://raw.githubusercontent.com/klavinws-star/alice-connect/main/src/assets/banner.png" width="100%" alt="Alice Connect — звук там, где вы"></a>
+<a href="https://github.com/klavinws-star/alice-connect"><picture><source media="(max-width: 600px)" srcset="assets/phone-layout/alice.svg"><img src="https://raw.githubusercontent.com/klavinws-star/alice-connect/main/src/assets/banner.png" width="100%" alt="Alice Connect — звук там, где вы"></picture></a>
 
-<p align="center"><a href="https://github.com/klavinws-star/alice-connect/releases"><img src="assets/showcase-buttons/alice-0.png" height="46" alt="Скачать"></a> <a href="https://github.com/klavinws-star/alice-connect/blob/main/docs/images/demo.gif"><img src="assets/showcase-buttons/alice-1.png" height="46" alt="Демо"></a> <a href="https://github.com/klavinws-star/alice-connect"><img src="assets/showcase-buttons/alice-2.png" height="46" alt="Код"></a></p>
+<p align="center"><a href="https://github.com/klavinws-star/alice-connect/releases"><picture><source media="(max-width: 600px)" srcset="assets/phone-layout/alice-0.svg"><img src="assets/showcase-buttons/alice-0.png" height="46" alt="Скачать"></picture></a> <a href="https://github.com/klavinws-star/alice-connect/blob/main/docs/images/demo.gif"><picture><source media="(max-width: 600px)" srcset="assets/phone-layout/alice-1.svg"><img src="assets/showcase-buttons/alice-1.png" height="46" alt="Демо"></picture></a> <a href="https://github.com/klavinws-star/alice-connect"><picture><source media="(max-width: 600px)" srcset="assets/phone-layout/alice-2.svg"><img src="assets/showcase-buttons/alice-2.png" height="46" alt="Код"></picture></a></p>
