@@ -30,7 +30,7 @@
 
 <a name="архангел"></a>
 
-<a href="https://github.com/klavinws-star/arkhangel-showcase"><picture><source media="(max-width: 600px)" srcset="assets/phone-layout/arkhangel.svg"><img src="assets/project-arkhangel-compact-v7.svg" width="100%" alt="Архангел — ChatGPT × PC control"></picture></a>
+<a href="https://github.com/klavinws-star/arkhangel-showcase"><img src="assets/arkhangel-universe.svg" width="100%" alt="ARKHANGEL — Universe"></a>
 
 <p align="center"><a href="https://github.com/klavinws-star/arkhangel-showcase"><picture><source media="(max-width: 350px)" srcset="assets/phone-layout/arkhangel-0-narrow.svg"><source media="(max-width: 600px)" srcset="assets/phone-layout/arkhangel-0-wide.svg"><img src="assets/showcase-buttons/arkhangel-0.png" height="46" alt="Проект"></picture></a> <a href="https://klavinws-star.github.io/arkhangel-showcase/#system"><picture><source media="(max-width: 350px)" srcset="assets/phone-layout/arkhangel-1-narrow.svg"><source media="(max-width: 600px)" srcset="assets/phone-layout/arkhangel-1-wide.svg"><img src="assets/showcase-buttons/arkhangel-1.png" height="46" alt="Архитектура"></picture></a></p>
 
