@@ -9,6 +9,8 @@
 
 </div>
 
+<p align="center"><img src="assets/personal-os-final/top.svg" width="100%" alt="Мои проекты"><br><a href="https://github.com/klavinws-star/arkhangel-showcase"><img src="assets/personal-os-final/arkhangel-showcase.svg" width="16.66%" alt="ARKHANGEL"></a><a href="https://github.com/klavinws-star/AdShh"><img src="assets/personal-os-final/adshh.svg" width="16.66%" alt="AdShh"></a><a href="https://github.com/klavinws-star/ChoiceForm"><img src="assets/personal-os-final/choiceform.svg" width="16.66%" alt="ChoiceForm"></a><a href="https://github.com/klavinws-star/veresnik"><img src="assets/personal-os-final/veresnik.svg" width="16.66%" alt="Вересник"></a><a href="https://github.com/klavinws-star/alice-connect"><img src="assets/personal-os-final/alice-connect.svg" width="16.66%" alt="Alice Connect"></a><a href="https://github.com/klavinws-star/yandex-disk-backup"><img src="assets/personal-os-final/yandex-disk-backup.svg" width="16.66%" alt="CloudVault"></a><br><a href="https://github.com/klavinws-star/?tab=repositories"><img src="assets/personal-os-final/bottom.svg" width="100%" alt="Все репозитории"></a></p>
+
 <p align="center"><a href="https://raw.githubusercontent.com/klavinws-star/klavinws-star/main/assets/about-workshop-v25.svg"><picture><source media="(max-width: 767px)" srcset="assets/phone-layout/about-workshop-phone.svg"><img src="assets/about-workshop-v25.svg" width="100%" alt="Подход к работе и технологии"></picture></a></p>
 
 <a name="избранные-проекты"></a>
