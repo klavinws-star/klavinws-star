@@ -1,3 +1,5 @@
+<p align="center"><strong>Русский</strong> · <a href="https://github.com/klavinws-star/klavinws-star/blob/main/README.en.md">English</a></p>
+
 <div align="center">
 
 <picture>
